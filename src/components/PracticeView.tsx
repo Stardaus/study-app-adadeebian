@@ -22,33 +22,25 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   const [componentId, setComponentId] = useState<string | null>(null);
   const [questions, setQuestions] = useState<Question[]>([]);
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [showExitConfirm, setShowExitConfirm] = useState(false);
   
-  // Scoring state
   const [correctCount, setCorrectCount] = useState(0);
   const [isAnswered, setIsAnswered] = useState(false);
   const [selectedOption, setSelectedOption] = useState<string | null>(null);
   const [isCorrect, setIsCorrect] = useState(false);
   const [isCompleted, setIsCompleted] = useState(false);
 
-  // Matching specific state
   const [selectedLeft, setSelectedLeft] = useState<string | null>(null);
-  const [matches, setMatches] = useState<Record<string, string>>({}); // left -> right
+  const [matches, setMatches] = useState<Record<string, string>>({});
   const [shuffledLeft, setShuffledLeft] = useState<string[]>([]);
   const [shuffledRight, setShuffledRight] = useState<string[]>([]);
 
-  // Ordering specific state
   const [orderedItems, setOrderedItems] = useState<string[]>([]);
   const [availableItems, setAvailableItems] = useState<string[]>([]);
 
-  // Initialize practice
   useEffect(() => {
-    // Select component: use passed ID or get adaptive weak one
     const targetCompId = adaptiveComponentId || getAdaptiveComponent(subjectId);
-    if (!targetCompId) {
-      onClose();
-      return;
-    }
-    
+    if (!targetCompId) { onClose(); return; }
     setComponentId(targetCompId);
     const generated = generateQuestionsForComponent(targetCompId, 5);
     setQuestions(generated);
@@ -57,22 +49,16 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
   const activeQuestion: Question | undefined = questions[currentIndex];
   const compInfo = componentId ? findComponentById(componentId) : null;
 
-  // Initialize specific question structures when active question changes
   useEffect(() => {
     if (!activeQuestion) return;
-
     setIsAnswered(false);
     setSelectedOption(null);
     setSelectedLeft(null);
     setMatches({});
-
     if (activeQuestion.type === 'matching' && activeQuestion.matchingPairs) {
-      const lefts = activeQuestion.matchingPairs.map(p => p.left);
-      const rights = activeQuestion.matchingPairs.map(p => p.right);
-      setShuffledLeft(shuffleArray(lefts));
-      setShuffledRight(shuffleArray(rights));
+      setShuffledLeft(shuffleArray(activeQuestion.matchingPairs.map(p => p.left)));
+      setShuffledRight(shuffleArray(activeQuestion.matchingPairs.map(p => p.right)));
     }
-
     if (activeQuestion.type === 'ordering' && activeQuestion.orderItems) {
       setAvailableItems(shuffleArray(activeQuestion.orderItems));
       setOrderedItems([]);
@@ -81,78 +67,45 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
 
   if (!componentId || !activeQuestion || !compInfo) {
     return (
-      <div className="flex items-center justify-center min-h-[300px]">
-        <div className="animate-spin rounded-full h-12 w-12 border-b-2 border-teal-500"></div>
+      <div className="flex flex-col items-center justify-center min-h-[300px] gap-3">
+        <div className="w-10 h-10 rounded-full border-2 border-teal-500 border-t-transparent animate-spin" />
+        <p className="text-sm text-slate-400 font-medium">Menyediakan soalan…</p>
       </div>
     );
   }
 
-  // Answer handling for Multiple Choice
   const handleOptionSelect = (option: string) => {
     if (isAnswered) return;
-    
     setSelectedOption(option);
     const correct = option === activeQuestion.correctAnswer;
     setIsCorrect(correct);
-    if (correct) {
-      setCorrectCount(prev => prev + 1);
-    }
+    if (correct) setCorrectCount(prev => prev + 1);
     setIsAnswered(true);
   };
 
-  // Matching logic
-  const handleLeftClick = (item: string) => {
-    if (isAnswered) return;
-    setSelectedLeft(item);
-  };
+  const handleLeftClick = (item: string) => { if (!isAnswered) setSelectedLeft(item); };
 
   const handleRightClick = (item: string) => {
     if (isAnswered || !selectedLeft) return;
-    
-    // Add match (override if already matched)
-    setMatches(prev => ({
-      ...prev,
-      [selectedLeft]: item
-    }));
+    setMatches(prev => ({ ...prev, [selectedLeft]: item }));
     setSelectedLeft(null);
   };
 
   const removeMatch = (leftItem: string) => {
     if (isAnswered) return;
-    setMatches(prev => {
-      const next = { ...prev };
-      delete next[leftItem];
-      return next;
-    });
+    setMatches(prev => { const n = { ...prev }; delete n[leftItem]; return n; });
   };
 
   const handleCheckMatching = () => {
     if (isAnswered) return;
-    
-    // Verify matches
-    let allCorrect = true;
     const pairs = activeQuestion.matchingPairs || [];
-    
-    // Must match all pairs
-    if (Object.keys(matches).length !== pairs.length) {
-      allCorrect = false;
-    } else {
-      for (const pair of pairs) {
-        if (matches[pair.left] !== pair.right) {
-          allCorrect = false;
-          break;
-        }
-      }
-    }
-
+    const allCorrect = Object.keys(matches).length === pairs.length &&
+      pairs.every(p => matches[p.left] === p.right);
     setIsCorrect(allCorrect);
-    if (allCorrect) {
-      setCorrectCount(prev => prev + 1);
-    }
+    if (allCorrect) setCorrectCount(prev => prev + 1);
     setIsAnswered(true);
   };
 
-  // Ordering logic
   const handleSelectItem = (item: string) => {
     if (isAnswered) return;
     setAvailableItems(prev => prev.filter(i => i !== item));
@@ -167,101 +120,127 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
 
   const handleCheckOrdering = () => {
     if (isAnswered) return;
-
     const correctOrder = activeQuestion.orderItems || [];
-    let allCorrect = true;
-
-    if (orderedItems.length !== correctOrder.length) {
-      allCorrect = false;
-    } else {
-      for (let i = 0; i < correctOrder.length; i++) {
-        if (orderedItems[i] !== correctOrder[i]) {
-          allCorrect = false;
-          break;
-        }
-      }
-    }
-
+    const allCorrect = orderedItems.length === correctOrder.length &&
+      orderedItems.every((item, i) => item === correctOrder[i]);
     setIsCorrect(allCorrect);
-    if (allCorrect) {
-      setCorrectCount(prev => prev + 1);
-    }
+    if (allCorrect) setCorrectCount(prev => prev + 1);
     setIsAnswered(true);
   };
 
-  // Advance to next question or complete
   const handleNext = () => {
     if (currentIndex < questions.length - 1) {
       setCurrentIndex(prev => prev + 1);
     } else {
-      // Save practice log
       addPracticeLog(subjectId, componentId, correctCount, questions.length);
       setIsCompleted(true);
     }
   };
 
+  const scorePercent = Math.round((correctCount / questions.length) * 100);
+
+  const getScoreLabel = (pct: number) => {
+    if (pct >= 80) return { label: 'Mumtaz! 🌟', color: 'text-green-700 dark:text-green-400' };
+    if (pct >= 60) return { label: 'Jayyid 👍', color: 'text-amber-700 dark:text-amber-400' };
+    return { label: 'Teruskan Usaha 💪', color: 'text-red-600 dark:text-red-400' };
+  };
+
   return (
-    <div className="max-w-xl mx-auto px-4 py-8">
-      {/* Top Header */}
-      <div className="flex justify-between items-center mb-6">
-        <div>
-          <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400">
+    <div className="max-w-xl mx-auto px-4 py-6 animate-fade-slide-in">
+      {/* Exit Confirm Modal */}
+      {showExitConfirm && (
+        <div className="fixed inset-0 z-50 flex items-center justify-center p-4"
+          style={{ background: 'rgba(0,0,0,0.4)', backdropFilter: 'blur(4px)' }}
+        >
+          <div className="bg-white dark:bg-slate-900 rounded-3xl p-6 max-w-sm w-full shadow-2xl animate-scale-in">
+            <div className="text-4xl text-center mb-3">🚪</div>
+            <h3 className="font-bold font-display text-slate-800 dark:text-slate-200 text-center mb-2">Keluar Latihan?</h3>
+            <p className="text-sm text-slate-500 dark:text-slate-400 text-center mb-5">Kemajuan semasa tidak akan disimpan.</p>
+            <div className="flex gap-2">
+              <button 
+                onClick={() => setShowExitConfirm(false)}
+                className="flex-1 py-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-400 font-semibold text-sm hover:bg-slate-50 dark:hover:bg-slate-800 transition-all"
+              >
+                Teruskan
+              </button>
+              <button 
+                onClick={onClose}
+                className="flex-1 py-2.5 rounded-xl bg-red-500 hover:bg-red-600 text-white font-bold text-sm transition-all"
+              >
+                Ya, Keluar
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
+
+      {/* Header */}
+      <div className="flex justify-between items-center mb-5">
+        <div className="min-w-0 flex-1 mr-3">
+          <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400">
             Latihan Pintar • {compInfo.subject.name}
           </span>
-          <h2 className="text-sm font-semibold text-slate-700 dark:text-slate-300 truncate max-w-[300px]">
+          <h2 className="text-sm font-semibold text-slate-700 dark:text-slate-300 truncate">
             {compInfo.component.title}
           </h2>
         </div>
         <button 
-          onClick={() => {
-            if (confirm('Adakah anda pasti mahu keluar dari latihan? Kemajuan semasa tidak akan disimpan.')) {
-              onClose();
-            }
-          }}
-          className="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 text-lg font-bold"
+          onClick={() => setShowExitConfirm(true)}
+          className="w-8 h-8 flex items-center justify-center rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-500 hover:bg-slate-200 dark:hover:bg-slate-700 transition-all text-sm font-bold active:scale-90"
+          aria-label="Keluar"
         >
-          ✖️
+          ✕
         </button>
       </div>
 
       {!isCompleted ? (
-        <div>
-          {/* Progress Bar */}
-          <div className="mb-6">
-            <div className="flex justify-between text-xs text-slate-500 dark:text-slate-400 font-semibold mb-1">
-              <span>Soalan {currentIndex + 1} dari {questions.length}</span>
-              <span>Betul: {correctCount}</span>
-            </div>
-            <div className="w-full bg-slate-200 dark:bg-slate-800 rounded-full h-1.5 overflow-hidden">
+        <>
+          {/* Progress */}
+          <div className="flex items-center gap-2 mb-5">
+            <div className="flex-1 bg-slate-100 dark:bg-slate-800 rounded-full h-2 overflow-hidden">
               <div 
-                className="h-full bg-teal-500 rounded-full transition-all duration-300"
-                style={{ width: `${((currentIndex + 1) / questions.length) * 100}%` }}
+                className="h-full bg-gradient-to-r from-teal-400 to-teal-600 rounded-full transition-all duration-500 progress-bar-fill"
+                style={{ width: `${((currentIndex) / questions.length) * 100}%` }}
               />
+            </div>
+            <span className="text-xs font-bold text-teal-600 dark:text-teal-400 shrink-0">
+              {currentIndex + 1}/{questions.length}
+            </span>
+            <div className="flex items-center gap-1 shrink-0 bg-green-50 dark:bg-green-950/30 px-2 py-0.5 rounded-lg">
+              <span className="text-[10px]">✓</span>
+              <span className="text-xs font-bold text-green-700 dark:text-green-400">{correctCount}</span>
             </div>
           </div>
 
           {/* Question Card */}
-          <div className="glass-panel p-6 rounded-3xl shadow-md mb-6 border border-slate-100 dark:border-slate-800/80">
-            <span className="text-[10px] font-extrabold uppercase tracking-widest px-2 py-0.5 bg-teal-50 dark:bg-teal-950/30 text-teal-600 dark:text-teal-400 rounded-md">
+          <div className="glass-panel p-5 rounded-3xl shadow-md mb-4 border border-slate-100 dark:border-slate-800/80">
+            <span className="inline-block text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-1 bg-teal-50 dark:bg-teal-950/30 text-teal-600 dark:text-teal-400 rounded-lg mb-3">
               {activeQuestion.instruction}
             </span>
-            <p className="text-base font-bold text-slate-800 dark:text-slate-100 mt-3 mb-6 leading-relaxed whitespace-pre-line">
+            <p className="text-base font-bold text-slate-800 dark:text-slate-100 mb-5 leading-relaxed whitespace-pre-line">
               {activeQuestion.prompt}
             </p>
 
-            {/* Render Multiple Choice */}
+            {/* Multiple Choice */}
             {activeQuestion.type === 'multiple-choice' && activeQuestion.options && (
-              <div className="flex flex-col gap-3">
+              <div className="flex flex-col gap-2.5">
                 {activeQuestion.options.map((opt, i) => {
-                  let btnStyle = 'border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-900/60 bg-white/40 dark:bg-slate-900/10';
+                  const label = ['A', 'B', 'C', 'D'][i];
+                  let btnStyle = 'border-slate-200 dark:border-slate-700 hover:border-teal-400 dark:hover:border-teal-700 hover:bg-teal-50/50 dark:hover:bg-teal-950/10 bg-white dark:bg-slate-900/30';
+                  let labelStyle = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-400';
+                  let icon = null;
                   
                   if (isAnswered) {
                     if (opt === activeQuestion.correctAnswer) {
-                      btnStyle = 'bg-green-100 dark:bg-green-950/40 border-green-500 text-green-800 dark:text-green-300';
+                      btnStyle = 'bg-green-50 dark:bg-green-950/30 border-green-400 dark:border-green-700';
+                      labelStyle = 'bg-green-500 text-white';
+                      icon = <span className="text-green-500 font-bold text-base shrink-0">✓</span>;
                     } else if (opt === selectedOption) {
-                      btnStyle = 'bg-red-100 dark:bg-red-950/40 border-red-500 text-red-800 dark:text-red-300';
+                      btnStyle = 'bg-red-50 dark:bg-red-950/30 border-red-400 dark:border-red-700';
+                      labelStyle = 'bg-red-500 text-white';
+                      icon = <span className="text-red-500 font-bold text-base shrink-0">✗</span>;
                     } else {
-                      btnStyle = 'opacity-50 border-slate-200 dark:border-slate-800 bg-white/40 dark:bg-slate-900/10';
+                      btnStyle = 'opacity-40 border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900/30';
                     }
                   }
                   
@@ -270,39 +249,39 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                       key={i}
                       disabled={isAnswered}
                       onClick={() => handleOptionSelect(opt)}
-                      className={`w-full p-4 text-left font-medium rounded-xl border text-sm transition-all focus:outline-none flex justify-between items-center ${btnStyle}`}
+                      className={`w-full p-3.5 text-left font-medium rounded-2xl border text-sm transition-all duration-150 flex items-center gap-3 ${btnStyle} active:scale-[0.99]`}
                     >
-                      <span>{opt}</span>
-                      {isAnswered && opt === activeQuestion.correctAnswer && <span className="text-green-500 text-base">✓</span>}
-                      {isAnswered && opt === selectedOption && opt !== activeQuestion.correctAnswer && <span className="text-red-500 text-base">✗</span>}
+                      <span className={`w-6 h-6 rounded-lg text-xs font-bold flex items-center justify-center shrink-0 transition-colors ${labelStyle}`}>
+                        {label}
+                      </span>
+                      <span className="flex-1">{opt}</span>
+                      {icon}
                     </button>
                   );
                 })}
               </div>
             )}
 
-            {/* Render Matching (Suai Padan) */}
+            {/* Matching */}
             {activeQuestion.type === 'matching' && (
               <div>
-                <div className="grid grid-cols-2 gap-4 mb-6">
-                  {/* Left Column (Arabic/Jawi) */}
+                <div className="grid grid-cols-2 gap-3 mb-4">
                   <div className="flex flex-col gap-2">
-                    <span className="text-xs font-bold text-slate-400 mb-1 text-center">Jawi / Arab</span>
+                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider text-center">Jawi / Arab</span>
                     {shuffledLeft.map(leftItem => {
                       const isMatched = !!matches[leftItem];
                       const isSel = selectedLeft === leftItem;
-                      
                       return (
                         <button
                           key={leftItem}
                           disabled={isAnswered || isMatched}
                           onClick={() => handleLeftClick(leftItem)}
-                          className={`p-3 text-center border font-sans text-lg rounded-xl transition-all ${
+                          className={`p-3 text-center text-lg rounded-xl border transition-all duration-150 ${
                             isMatched 
-                              ? 'bg-slate-100 dark:bg-slate-800 text-slate-400 border-slate-200 dark:border-slate-800 opacity-60' 
+                              ? 'bg-slate-100 dark:bg-slate-800 text-slate-400 border-slate-200 dark:border-slate-700 opacity-50' 
                               : isSel 
-                                ? 'bg-teal-500 text-white border-teal-500 shadow-md scale-[1.02]' 
-                                : 'bg-white/50 dark:bg-slate-900/30 border-slate-200 dark:border-slate-800 hover:border-teal-400 dark:hover:border-teal-800'
+                                ? 'bg-teal-500 text-white border-teal-500 shadow-md scale-105 ring-2 ring-teal-300 ring-offset-1' 
+                                : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 hover:border-teal-400 hover:shadow-sm'
                           }`}
                         >
                           {leftItem}
@@ -310,24 +289,21 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                       );
                     })}
                   </div>
-
-                  {/* Right Column (Malay/Translit) */}
                   <div className="flex flex-col gap-2">
-                    <span className="text-xs font-bold text-slate-400 mb-1 text-center">Maksud</span>
+                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider text-center">Maksud</span>
                     {shuffledRight.map(rightItem => {
                       const isMatched = Object.values(matches).includes(rightItem);
-                      
                       return (
                         <button
                           key={rightItem}
                           disabled={isAnswered || isMatched || !selectedLeft}
                           onClick={() => handleRightClick(rightItem)}
-                          className={`p-3 text-center border text-xs font-medium rounded-xl transition-all ${
+                          className={`p-3 text-center text-xs font-medium rounded-xl border transition-all duration-150 ${
                             isMatched 
-                              ? 'bg-slate-100 dark:bg-slate-800 text-slate-400 border-slate-200 dark:border-slate-800 opacity-60' 
+                              ? 'bg-slate-100 dark:bg-slate-800 text-slate-400 border-slate-200 dark:border-slate-700 opacity-50' 
                               : selectedLeft 
-                                ? 'bg-teal-50/50 dark:bg-teal-950/20 border-teal-300 dark:border-teal-900 animate-soft-pulse cursor-pointer hover:border-teal-500' 
-                                : 'bg-white/50 dark:bg-slate-900/30 border-slate-200 dark:border-slate-800 opacity-50 cursor-not-allowed'
+                                ? 'bg-teal-50 dark:bg-teal-950/20 border-teal-300 dark:border-teal-800 animate-soft-pulse cursor-pointer hover:border-teal-500 hover:bg-teal-100 dark:hover:bg-teal-950/40' 
+                                : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 opacity-50 cursor-not-allowed'
                           }`}
                         >
                           {rightItem}
@@ -337,35 +313,23 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   </div>
                 </div>
 
-                {/* Display Matches */}
                 {Object.keys(matches).length > 0 && (
-                  <div className="mt-4 p-3 bg-slate-50 dark:bg-slate-900/40 rounded-xl">
-                    <h4 className="text-xs font-bold text-slate-400 mb-2">Padanan Anda:</h4>
-                    <div className="flex flex-col gap-2">
+                  <div className="mb-4 p-3 bg-slate-50 dark:bg-slate-900/40 rounded-2xl border border-slate-100 dark:border-slate-800">
+                    <h4 className="text-[10px] font-bold text-slate-400 uppercase tracking-wider mb-2">Padanan Anda</h4>
+                    <div className="flex flex-col gap-1.5">
                       {Object.entries(matches).map(([left, right]) => {
-                        let rowStyle = 'bg-white dark:bg-slate-900 border-slate-100 dark:border-slate-800/80';
-                        
+                        let rowStyle = 'bg-white dark:bg-slate-900 border-slate-100 dark:border-slate-800';
                         if (isAnswered) {
                           const pair = activeQuestion.matchingPairs?.find(p => p.left === left);
-                          const isCorrectMatch = pair?.right === right;
-                          rowStyle = isCorrectMatch 
-                            ? 'bg-green-50 dark:bg-green-950/30 border-green-200 dark:border-green-900/30 text-green-700 dark:text-green-400' 
+                          rowStyle = pair?.right === right
+                            ? 'bg-green-50 dark:bg-green-950/30 border-green-200 dark:border-green-900/30 text-green-700 dark:text-green-400'
                             : 'bg-red-50 dark:bg-red-950/30 border-red-200 dark:border-red-900/30 text-red-700 dark:text-red-400';
                         }
-                        
                         return (
-                          <div 
-                            key={left} 
-                            className={`flex justify-between items-center px-3 py-2 border rounded-lg text-xs font-semibold ${rowStyle}`}
-                          >
-                            <span className="font-sans text-sm">{left} ➔ {right}</span>
+                          <div key={left} className={`flex justify-between items-center px-3 py-1.5 border rounded-xl text-xs font-semibold ${rowStyle}`}>
+                            <span>{left} → {right}</span>
                             {!isAnswered && (
-                              <button 
-                                onClick={() => removeMatch(left)}
-                                className="text-slate-400 hover:text-red-500 text-sm font-bold"
-                              >
-                                ✕
-                              </button>
+                              <button onClick={() => removeMatch(left)} className="text-slate-300 hover:text-red-400 transition-colors ml-2">✕</button>
                             )}
                           </div>
                         );
@@ -374,50 +338,47 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   </div>
                 )}
 
-                {/* Verify Button */}
                 {!isAnswered && (
                   <button
                     disabled={Object.keys(matches).length < (activeQuestion.matchingPairs?.length || 0)}
                     onClick={handleCheckMatching}
-                    className="w-full py-3 bg-teal-600 hover:bg-teal-700 disabled:opacity-50 text-white font-bold rounded-xl mt-4 shadow-sm"
+                    className="w-full py-3 rounded-xl text-white font-bold transition-all disabled:opacity-40 active:scale-[0.99]"
+                    style={{ background: 'linear-gradient(135deg, #0d9488, #0891b2)' }}
                   >
-                    Semak Padanan
+                    Semak Padanan ✓
                   </button>
                 )}
               </div>
             )}
 
-            {/* Render Ordering (Susun Urutan) */}
+            {/* Ordering */}
             {activeQuestion.type === 'ordering' && (
               <div>
-                {/* Arranged Items Box */}
-                <div className="p-4 bg-slate-50 dark:bg-slate-900/40 rounded-xl border border-dashed border-slate-200 dark:border-slate-800 min-h-[100px] mb-4">
-                  <span className="text-[10px] font-bold text-slate-400 block mb-2">Susunan Jawapan Anda:</span>
+                <div className="p-3 bg-slate-50 dark:bg-slate-900/40 rounded-2xl border border-dashed border-slate-200 dark:border-slate-700 min-h-[80px] mb-3">
+                  <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-2">Susunan Anda</span>
                   {orderedItems.length === 0 ? (
-                    <span className="text-xs text-slate-400 italic">Klik pilihan di bawah untuk menyusun...</span>
+                    <span className="text-xs text-slate-400 italic">Klik pilihan di bawah untuk menyusun…</span>
                   ) : (
-                    <div className="flex flex-col gap-2">
+                    <div className="flex flex-col gap-1.5">
                       {orderedItems.map((item, idx) => {
                         let itemStyle = 'bg-white dark:bg-slate-900 border-slate-100 dark:border-slate-800';
-                        
                         if (isAnswered) {
-                          const isCorrectIndex = activeQuestion.orderItems?.[idx] === item;
-                          itemStyle = isCorrectIndex
+                          const isCorrectIdx = activeQuestion.orderItems?.[idx] === item;
+                          itemStyle = isCorrectIdx
                             ? 'bg-green-50 dark:bg-green-950/30 border-green-300 dark:border-green-900/30 text-green-700 dark:text-green-400'
                             : 'bg-red-50 dark:bg-red-950/30 border-red-300 dark:border-red-900/30 text-red-700 dark:text-red-400';
                         }
-                        
                         return (
                           <div
                             key={idx}
                             onClick={() => handleUnselectItem(item)}
-                            className={`flex items-center gap-3 px-3 py-2 border rounded-lg text-xs font-semibold cursor-pointer select-none transition-all ${itemStyle}`}
+                            className={`flex items-center gap-2.5 px-3 py-2 border rounded-xl text-xs font-semibold cursor-pointer transition-all ${itemStyle}`}
                           >
-                            <span className="bg-teal-500 text-white w-5 h-5 flex items-center justify-center rounded-full text-[10px] font-bold">
+                            <span className="w-5 h-5 flex items-center justify-center bg-teal-500 text-white rounded-full text-[10px] font-bold shrink-0">
                               {idx + 1}
                             </span>
                             <span className="flex-1 whitespace-pre-wrap">{item}</span>
-                            {!isAnswered && <span className="text-slate-300 hover:text-slate-500">✕</span>}
+                            {!isAnswered && <span className="text-slate-300 hover:text-red-400">✕</span>}
                           </div>
                         );
                       })}
@@ -425,43 +386,41 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
                   )}
                 </div>
 
-                {/* Available Shuffled Items */}
                 {!isAnswered && availableItems.length > 0 && (
-                  <div className="mb-4">
-                    <span className="text-[10px] font-bold text-slate-400 block mb-2">Pilihan Sedia Ada:</span>
-                    <div className="flex flex-col gap-2">
+                  <div className="mb-3">
+                    <span className="text-[10px] font-bold text-slate-400 uppercase tracking-wider block mb-2">Pilihan Tersedia</span>
+                    <div className="flex flex-col gap-1.5">
                       {availableItems.map(item => (
                         <button
                           key={item}
                           onClick={() => handleSelectItem(item)}
-                          className="w-full text-left p-3 border border-slate-200 dark:border-slate-800 bg-white/50 dark:bg-slate-900/30 rounded-lg text-xs font-medium hover:border-teal-500 transition-all select-none whitespace-pre-wrap"
+                          className="w-full text-left p-3 border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 rounded-xl text-xs font-medium hover:border-teal-400 dark:hover:border-teal-700 hover:bg-teal-50/50 dark:hover:bg-teal-950/10 transition-all select-none whitespace-pre-wrap active:scale-[0.99]"
                         >
-                          ➕ {item}
+                          + {item}
                         </button>
                       ))}
                     </div>
                   </div>
                 )}
 
-                {/* Submit Ordering Button */}
                 {!isAnswered && (
                   <button
                     disabled={availableItems.length > 0}
                     onClick={handleCheckOrdering}
-                    className="w-full py-3 bg-teal-600 hover:bg-teal-700 disabled:opacity-50 text-white font-bold rounded-xl mt-2 shadow-sm"
+                    className="w-full py-3 rounded-xl text-white font-bold transition-all disabled:opacity-40 active:scale-[0.99]"
+                    style={{ background: 'linear-gradient(135deg, #0d9488, #0891b2)' }}
                   >
-                    Semak Susunan
+                    Semak Susunan ✓
                   </button>
                 )}
 
-                {/* Correct order guide if incorrect */}
                 {isAnswered && !isCorrect && (
-                  <div className="mt-4 p-4 bg-green-50 dark:bg-green-950/20 border border-green-200 dark:border-green-950/50 rounded-xl">
-                    <span className="text-[10px] font-bold text-green-700 dark:text-green-400 block mb-2">Susunan Yang Betul:</span>
-                    <div className="flex flex-col gap-2">
+                  <div className="mt-3 p-3 bg-green-50 dark:bg-green-950/20 border border-green-200 dark:border-green-900/40 rounded-2xl">
+                    <span className="text-[10px] font-bold text-green-700 dark:text-green-400 uppercase tracking-wider block mb-2">Susunan Yang Betul</span>
+                    <div className="flex flex-col gap-1.5">
                       {activeQuestion.orderItems?.map((item, idx) => (
-                        <div key={idx} className="flex items-center gap-3 text-xs font-semibold text-green-800 dark:text-green-300">
-                          <span className="bg-green-500 text-white w-5 h-5 flex items-center justify-center rounded-full text-[10px] font-bold">{idx + 1}</span>
+                        <div key={idx} className="flex items-center gap-2 text-xs font-semibold text-green-800 dark:text-green-300">
+                          <span className="w-5 h-5 flex items-center justify-center bg-green-500 text-white rounded-full text-[10px] font-bold">{idx + 1}</span>
                           <span>{item}</span>
                         </div>
                       ))}
@@ -472,65 +431,71 @@ export const PracticeView: React.FC<PracticeViewProps> = ({
             )}
           </div>
 
-          {/* Feedback & Navigation Panel */}
+          {/* Feedback Panel */}
           {isAnswered && (
-            <div className={`p-5 rounded-2xl border mb-6 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 transition-all ${
+            <div className={`p-4 rounded-2xl border flex items-center justify-between gap-3 animate-slide-up ${
               isCorrect 
-                ? 'bg-green-50 dark:bg-green-950/20 border-green-200 dark:border-green-900/20' 
-                : 'bg-red-50 dark:bg-red-950/20 border-red-200 dark:border-red-900/20'
+                ? 'bg-green-50 dark:bg-green-950/20 border-green-200 dark:border-green-900/30' 
+                : 'bg-red-50 dark:bg-red-950/20 border-red-200 dark:border-red-900/30'
             }`}>
-              <div>
-                <h3 className={`font-bold text-sm ${isCorrect ? 'text-green-800 dark:text-green-400' : 'text-red-800 dark:text-red-400'}`}>
-                  {isCorrect ? '🎉 Alhamdulillah, Betul!' : '😔 Kurang Tepat! Cubaan Yang Baik.'}
-                </h3>
-                <p className="text-slate-500 dark:text-slate-400 text-xs mt-1">
-                  {isCorrect 
-                    ? 'Syabas, anda telah menguasai maklumat ini.' 
-                    : 'Jangan putus asa, mari lihat jawapan betul dan terus mencuba.'}
+              <div className="min-w-0 flex-1">
+                <div className={`font-bold text-sm flex items-center gap-1.5 ${isCorrect ? 'text-green-700 dark:text-green-400' : 'text-red-700 dark:text-red-400'}`}>
+                  {isCorrect ? '🎉 Betul! Alhamdulillah!' : '😔 Kurang Tepat'}
+                </div>
+                <p className="text-xs text-slate-500 dark:text-slate-400 mt-0.5">
+                  {isCorrect ? 'Syabas! Teruskan pencapaian ini.' : 'Jangan putus asa. Cuba lagi!'}
                 </p>
               </div>
               <button
                 onClick={handleNext}
-                className={`py-2 px-6 text-white font-bold rounded-xl shadow-md transition-all transform hover:scale-[1.02] self-end sm:self-auto ${
-                  isCorrect ? 'bg-green-600 hover:bg-green-700' : 'bg-red-600 hover:bg-red-700'
+                className={`px-5 py-2.5 text-white font-bold rounded-xl shadow-sm text-sm transition-all active:scale-95 hover:shadow-md shrink-0 ${
+                  isCorrect ? 'bg-green-600 hover:bg-green-700' : 'bg-slate-600 hover:bg-slate-700'
                 }`}
               >
-                Seterusnya ➡️
+                {currentIndex < questions.length - 1 ? 'Seterusnya →' : 'Selesai ✓'}
               </button>
             </div>
           )}
-        </div>
+        </>
       ) : (
-        /* Practice Complete Screen */
-        <div className="glass-panel p-8 rounded-3xl shadow-lg text-center">
-          <div className="text-6xl mb-4">🏆</div>
-          <h2 className="text-2xl font-bold font-display text-slate-800 dark:text-slate-100 mb-2">
+        /* Completion Screen */
+        <div className="glass-panel p-8 rounded-3xl shadow-xl text-center animate-scale-in">
+          <div className="text-6xl mb-3 animate-bounce-in">
+            {scorePercent >= 80 ? '🏆' : scorePercent >= 60 ? '👍' : '💪'}
+          </div>
+          <h2 className="text-2xl font-bold font-display text-slate-800 dark:text-slate-100 mb-1">
             Latihan Selesai!
           </h2>
-          <p className="text-slate-500 dark:text-slate-400 text-sm mb-6 leading-relaxed">
-            Anda telah melengkapkan latihan adaptif. Skor anda telah direkodkan untuk mengemaskini tahap penguasaan subjek.
+          <p className={`text-base font-bold mb-5 ${getScoreLabel(scorePercent).color}`}>
+            {getScoreLabel(scorePercent).label}
           </p>
-
-          <div className="grid grid-cols-2 gap-4 mb-6">
-            <div className="bg-slate-50 dark:bg-slate-900/60 border border-slate-100 dark:border-slate-800/80 p-4 rounded-xl">
-              <div className="text-xs text-slate-400 font-semibold">SOALAN BETUL</div>
-              <div className="text-3xl font-extrabold text-teal-600 dark:text-teal-400 mt-1">
-                {correctCount} / {questions.length}
+          
+          {/* SVG Score Ring */}
+          <div className="relative w-28 h-28 mx-auto mb-5">
+            <svg className="w-full h-full -rotate-90" viewBox="0 0 100 100">
+              <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" strokeWidth="8" className="text-slate-100 dark:text-slate-800" />
+              <circle
+                cx="50" cy="50" r="40" fill="none"
+                stroke={scorePercent >= 80 ? '#22c55e' : scorePercent >= 60 ? '#f59e0b' : '#ef4444'}
+                strokeWidth="8" strokeLinecap="round"
+                strokeDasharray={`${(scorePercent / 100) * 251.3} 251.3`}
+                className="transition-all duration-1000"
+              />
+            </svg>
+            <div className="absolute inset-0 flex flex-col items-center justify-center">
+              <div className="text-2xl font-extrabold" style={{ color: scorePercent >= 80 ? '#22c55e' : scorePercent >= 60 ? '#f59e0b' : '#ef4444' }}>
+                {scorePercent}%
               </div>
-            </div>
-            <div className="bg-slate-50 dark:bg-slate-900/60 border border-slate-100 dark:border-slate-800/80 p-4 rounded-xl">
-              <div className="text-xs text-slate-400 font-semibold">SKOR PENILAIAN</div>
-              <div className="text-3xl font-extrabold text-indigo-600 dark:text-indigo-400 mt-1">
-                {Math.round((correctCount / questions.length) * 100)}%
-              </div>
+              <div className="text-[10px] text-slate-400 font-semibold">{correctCount}/{questions.length} betul</div>
             </div>
           </div>
 
-          <button
-            onClick={onClose}
-            className="w-full py-3.5 bg-teal-600 hover:bg-teal-700 text-white font-bold rounded-2xl shadow-md transition-all transform hover:scale-[1.02]"
-          >
-            Kembali ke Menu Subjek
+          <p className="text-slate-500 dark:text-slate-400 text-xs mb-6 leading-relaxed">
+            Skor anda telah direkodkan untuk mengemaskini tahap penguasaan subjek secara automatik.
+          </p>
+
+          <button onClick={onClose} className="btn-primary">
+            Kembali ke Subjek 🏠
           </button>
         </div>
       )}

@@ -1,7 +1,10 @@
 @import "tailwindcss";
 
+/* =========================================
+   DESIGN TOKENS & THEME
+   ========================================= */
 @theme {
-  --font-sans: 'Plus Jakarta Sans', 'Outfit', system-ui, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
   --font-display: 'Outfit', sans-serif;
   
   --color-brand-50: #f0fdfa;
@@ -11,72 +14,231 @@
   --color-brand-700: #0f766e;
 }
 
-/* Custom Utilities for Premium Aesthetics */
+/* =========================================
+   SCROLLBAR
+   ========================================= */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 4px; }
+.dark ::-webkit-scrollbar-thumb { background: #334155; }
+::-webkit-scrollbar-thumb:hover { background: #94a3b8; }
 
-/* Scrollbar styling */
-::-webkit-scrollbar {
-  width: 8px;
-  height: 8px;
-}
-::-webkit-scrollbar-track {
-  background: transparent;
-}
-::-webkit-scrollbar-thumb {
-  background: #cbd5e1;
-  border-radius: 4px;
-}
-.dark ::-webkit-scrollbar-thumb {
-  background: #475569;
-}
-::-webkit-scrollbar-thumb:hover {
-  background: #94a3b8;
-}
-
-/* 3D Card Flip styles for Flashcards */
-.perspective-1000 {
-  perspective: 1000px;
-}
-
-.transform-style-3d {
-  transform-style: preserve-3d;
-}
-
+/* =========================================
+   3D CARD FLIP
+   ========================================= */
+.perspective-1000 { perspective: 1000px; }
+.transform-style-3d { transform-style: preserve-3d; }
 .backface-hidden {
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
 }
+.rotate-y-180 { transform: rotateY(180deg); }
 
-.rotate-y-180 {
-  transform: rotateY(180deg);
-}
-
-/* Glassmorphism utility */
+/* =========================================
+   GLASSMORPHISM
+   ========================================= */
 .glass-panel {
-  background: rgba(255, 255, 255, 0.7);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  background: rgba(255, 255, 255, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  box-shadow: 0 4px 24px -4px rgba(0,0,0,0.06);
 }
-
 .dark .glass-panel {
-  background: rgba(15, 23, 42, 0.6);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border: 1px solid rgba(255, 255, 255, 0.05);
+  background: rgba(15, 23, 42, 0.65);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  box-shadow: 0 4px 24px -4px rgba(0,0,0,0.3);
 }
 
-/* Pulse animation for active highlights */
+/* =========================================
+   SCREEN TRANSITIONS
+   ========================================= */
+@keyframes fadeSlideIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeSlideOut {
+  from { opacity: 1; transform: translateY(0); }
+  to   { opacity: 0; transform: translateY(-8px); }
+}
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to   { opacity: 1; transform: scale(1); }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes bounceIn {
+  0%   { opacity: 0; transform: scale(0.3); }
+  50%  { opacity: 1; transform: scale(1.08); }
+  70%  { transform: scale(0.95); }
+  100% { transform: scale(1); }
+}
+@keyframes shimmer {
+  0%   { background-position: -468px 0; }
+  100% { background-position: 468px 0; }
+}
+@keyframes confettiFall {
+  0%   { transform: translateY(-10px) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(100px) rotate(360deg); opacity: 0; }
+}
 @keyframes softPulse {
-  0%, 100% {
-    transform: scale(1);
-    opacity: 1;
-  }
-  50% {
-    transform: scale(1.02);
-    opacity: 0.95;
-  }
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50%       { transform: scale(1.025); opacity: 0.9; }
+}
+@keyframes progressGrow {
+  from { width: 0%; }
+}
+@keyframes cardAppear {
+  from { opacity: 0; transform: rotateY(-15deg) scale(0.96); }
+  to   { opacity: 1; transform: rotateY(0deg) scale(1); }
+}
+@keyframes celebrationPop {
+  0%   { transform: scale(0); opacity: 0; }
+  60%  { transform: scale(1.15); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes gradientShift {
+  0%   { background-position: 0% 50%; }
+  50%  { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
 }
 
-.animate-soft-pulse {
-  animation: softPulse 2s infinite ease-in-out;
+.animate-fade-slide-in    { animation: fadeSlideIn 0.35s ease-out both; }
+.animate-scale-in          { animation: scaleIn 0.3s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.animate-slide-up          { animation: slideUp 0.4s ease-out both; }
+.animate-bounce-in         { animation: bounceIn 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.animate-soft-pulse        { animation: softPulse 2s infinite ease-in-out; }
+.animate-card-appear       { animation: cardAppear 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.animate-celebration       { animation: celebrationPop 0.5s cubic-bezier(0.34, 1.56, 0.64, 1) both; }
+.animate-gradient-shift    { animation: gradientShift 4s ease infinite; }
+
+/* Staggered animation delays */
+.delay-100 { animation-delay: 0.1s; }
+.delay-150 { animation-delay: 0.15s; }
+.delay-200 { animation-delay: 0.2s; }
+.delay-300 { animation-delay: 0.3s; }
+.delay-400 { animation-delay: 0.4s; }
+.delay-500 { animation-delay: 0.5s; }
+
+/* =========================================
+   SHIMMER SKELETON
+   ========================================= */
+.skeleton {
+  background: linear-gradient(90deg, #f0f0f0 25%, #e0e0e0 37%, #f0f0f0 63%);
+  background-size: 800px 104px;
+  animation: shimmer 1.5s infinite linear;
 }
+.dark .skeleton {
+  background: linear-gradient(90deg, #1e293b 25%, #334155 37%, #1e293b 63%);
+  background-size: 800px 104px;
+}
+
+/* =========================================
+   GRADIENT BACKGROUNDS
+   ========================================= */
+.hero-gradient {
+  background: linear-gradient(135deg, #f0fdfa 0%, #e0f2fe 50%, #f5f3ff 100%);
+}
+.dark .hero-gradient {
+  background: linear-gradient(135deg, #042f2e 0%, #0c1a2e 50%, #1e1b4b 100%);
+}
+.teal-gradient {
+  background: linear-gradient(135deg, #0d9488 0%, #0ea5e9 100%);
+  background-size: 200% 200%;
+}
+
+/* =========================================
+   BUTTON STYLES
+   ========================================= */
+.btn-primary {
+  @apply w-full py-3.5 text-white font-bold rounded-2xl shadow-md 
+         transition-all duration-200 transform active:scale-[0.97]
+         hover:shadow-lg hover:-translate-y-0.5;
+  background: linear-gradient(135deg, #0d9488, #0891b2);
+}
+.btn-primary:hover {
+  background: linear-gradient(135deg, #0f766e, #0284c7);
+}
+.btn-danger {
+  @apply flex-1 py-3.5 border-2 border-red-200 dark:border-red-900/60
+         text-red-600 dark:text-red-400 bg-white dark:bg-slate-900 
+         hover:bg-red-50 dark:hover:bg-red-950/20 font-bold rounded-2xl 
+         transition-all duration-200 active:scale-[0.97];
+}
+.btn-success {
+  @apply flex-1 py-3.5 text-white font-bold rounded-2xl shadow-md 
+         transition-all duration-200 active:scale-[0.97] hover:shadow-lg;
+  background: linear-gradient(135deg, #0d9488, #059669);
+}
+
+/* =========================================
+   PROGRESS BAR
+   ========================================= */
+.progress-bar-fill {
+  animation: progressGrow 0.6s cubic-bezier(0.34, 1.56, 0.64, 1) both;
+}
+
+/* =========================================
+   CARD HOVER EFFECTS
+   ========================================= */
+.subject-card {
+  transition: all 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.subject-card:hover {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0 12px 32px -8px rgba(0,0,0,0.12);
+}
+.dark .subject-card:hover {
+  box-shadow: 0 12px 32px -8px rgba(0,0,0,0.4);
+}
+
+/* =========================================
+   ACHIEVEMENT BADGE
+   ========================================= */
+.achievement-badge {
+  position: relative;
+  overflow: hidden;
+}
+.achievement-badge::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(45deg, transparent 30%, rgba(255,255,255,0.3) 50%, transparent 70%);
+  transform: translateX(-100%);
+  transition: transform 0.4s;
+}
+.achievement-badge:hover::before {
+  transform: translateX(100%);
+}
+
+/* =========================================
+   CONFETTI PARTICLES
+   ========================================= */
+.confetti-particle {
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  animation: confettiFall 1.2s ease-out both;
+  pointer-events: none;
+}
+
+/* =========================================
+   TYPOGRAPHY UTILITIES  
+   ========================================= */
+.font-display { font-family: var(--font-display); }
+.text-gradient {
+  background: linear-gradient(135deg, #0d9488, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* =========================================
+   SAFE AREA (mobile notch)
+   ========================================= */
+.safe-bottom { padding-bottom: env(safe-area-inset-bottom, 12px); }
