@@ -1,0 +1,18 @@
+{
+  "name": "AdaDebian - Aplikasi Pembelajaran KAFA Tahun 2",
+  "short_name": "AdaDebian",
+  "description": "Aplikasi Pembelajaran KAFA/UPKK Tahun 2 secara interaktif dan luar talian.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#F8F9FA",
+  "theme_color": "#0d9488",
+  "icons": [
+    {
+      "src": "logo.jpg",
+      "sizes": "1024x1024",
+      "type": "image/jpeg",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,3097 @@
+[
+  {
+    "id": "akhlak",
+    "name": "Akhlak",
+    "lessons": [
+      {
+        "lessonNum": 1,
+        "title": "Adab Makan dan Minum",
+        "components": [
+          {
+            "id": "akhlak-1-1",
+            "componentNum": "1.1",
+            "title": "Adab Sebelum Makan dan Minum",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Membasuh kedua-dua belah tangan dengan sabun sehingga bersih sebelum memegang makanan.",
+              "Duduk dengan tertib, sopan, dan tenang di tempat makan.",
+              "Membaca doa makan sebelum mula menyuap makanan ke dalam mulut."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "akhlak-1-2",
+            "componentNum": "1.2",
+            "title": "Adab Ketika Makan dan Minum",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Menggunakan tangan kanan ketika menyuap makanan dan minum air.",
+              "Mengambil makanan yang paling dekat dengan kita terlebih dahulu.",
+              "Makan dengan tenang, tidak gelojoh, dan tidak bercakap semasa mulut penuh.",
+              "Menjaga kebersihan dan tidak mencela makanan jika kita tidak menyukainya."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "akhlak-1-3",
+            "componentNum": "1.3",
+            "title": "Adab Selepas Makan dan Minum",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Membaca doa selepas makan sebagai tanda syukur kepada Allah SWT.",
+              "Membasuh tangan dan berkumur-kumur sehingga bersih daripada sisa makanan.",
+              "Membantu ibu bapa mengemas meja makan, mengumpul pinggan kotor, dan membuang sisa ke dalam tong sampah."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          },
+          {
+            "id": "akhlak-1-4",
+            "componentNum": "1.4",
+            "title": "Doa Sebelum dan Selepas Makan",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Doa Sebelum Makan: \"Allahumma barik lana fima razaqtana waqina 'azaban-nar\" (Ya Allah, berkatilah rezeki kami dan selamatkan kami dari azab neraka).",
+              "Doa Selepas Makan: \"Alhamdulillahil-lazi at'amana wasaqana waja'alana minal-muslimin\" (Segala puji bagi Allah yang memberi kami makan minum dan menjadikan kami orang Islam).",
+              "Jika terlupa membaca doa di awal makan, bacalah: \"Bismillahi fi awwalihi wa akhirihi\"."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "fill-in-the-blanks",
+              "ordering"
+            ]
+          },
+          {
+            "id": "akhlak-1-5",
+            "componentNum": "1.5",
+            "title": "Dalil Adab Makan dan Minum",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Rasulullah SAW bersabda: \"Wahai anak, sebutlah nama Allah (baca Bismillah), makanlah dengan tangan kananmu, dan makanlah makanan yang paling hampir denganmu.\" (Riwayat Al-Bukhari).",
+              "Pesanan Nabi Muhammad SAW ini wajib kita ikuti dalam kehidupan seharian."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-1-6",
+            "componentNum": "1.6",
+            "title": "Fadhilah Beradab Semasa Makan dan Minum",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Mendapat ganjaran pahala serta kasih sayang daripada Allah SWT dan Rasulullah SAW.",
+              "Tubuh badan menjadi sihat, cergas, dan terhindar daripada kuman atau penyakit.",
+              "Mengelakkan pembaziran dan diberkati rezeki makanan yang kita makan."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-1-7",
+            "componentNum": "1.7",
+            "title": "Akibat Tidak Beradab Semasa Makan dan Minum",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Mendapat dosa serta dibenci oleh Allah SWT dan Rasulullah SAW.",
+              "Syaitan akan turut serta berkongsi makanan dan minuman bersama kita.",
+              "Mudah mendapat penyakit perut dan rezeki menjadi tidak berkat."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 2,
+        "title": "Adab Tidur",
+        "components": [
+          {
+            "id": "akhlak-2-1",
+            "componentNum": "2.1",
+            "title": "Adab Sebelum Tidur",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Menggosok gigi, membersihkan muka, dan mengambil wuduk sebelum masuk tidur.",
+              "Memakai pakaian tidur yang bersih, longgar, dan menutup aurat dengan sopan.",
+              "Mengibas tempat tidur sebanyak tiga kali untuk membersihkan habuk atau serangga kecil.",
+              "Tidur di awal waktu agar mudah bangun awal pagi keesokannya."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "akhlak-2-2",
+            "componentNum": "2.2",
+            "title": "Adab Ketika Tidur",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Memulakan tidur dengan membaca doa sebelum tidur.",
+              "Tidur mengiring di atas rusuk sebelah kanan dan menghadap ke arah Kiblat.",
+              "Elakkan tidur meniarap kerana ia tidak disukai oleh Rasulullah SAW dan tidak baik untuk kesihatan."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-2-3",
+            "componentNum": "2.3",
+            "title": "Adab Selepas Bangun Tidur",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Bangun dengan segera apabila terjaga daripada tidur tanpa bertangguh.",
+              "Membaca doa bangun tidur sebagai tanda syukur dikembalikan nyawa oleh Allah.",
+              "Mengemas katil sendiri seperti melipat selimut dan menyusun bantal dengan kemas.",
+              "Terus ke bilik air untuk membersihkan diri dan mengambil wuduk untuk solat Subuh."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "ordering"
+            ]
+          },
+          {
+            "id": "akhlak-2-4",
+            "componentNum": "2.4",
+            "title": "Doa Sebelum dan Selepas Tidur",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Doa Sebelum Tidur: \"Bismika-llahumma amutu wa ahya\" (Dengan nama-Mu ya Allah, aku mati dan aku hidup).",
+              "Doa Bangun Tidur: \"Alhamdulillahil-lazi ahyana ba'da ma amatana wa ilaihin-nusyur\" (Segala puji bagi Allah yang menghidupkan kami selepas mematikan kami dan kepada-Nya kami kembali)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "fill-in-the-blanks",
+              "matching"
+            ]
+          },
+          {
+            "id": "akhlak-2-5",
+            "componentNum": "2.5",
+            "title": "Fadhilah Mengamalkan Adab Tidur",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Mendapat perlindungan daripada gangguan syaitan dan mimpi buruk sepanjang malam.",
+              "Bangun tidur dengan badan yang segar, bertenaga, dan bersemangat.",
+              "Menjadi seorang yang berdisiplin tinggi dan dapat menunaikan solat Subuh tepat pada waktunya."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-2-6",
+            "componentNum": "2.6",
+            "title": "Akibat Tidak Beradab Sebelum dan Selepas Tidur",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Mengantuk dan letih di dalam kelas serta tidak dapat fokus belajar.",
+              "Mudah diganggu syaitan sehingga mengalami mimpi yang menakutkan.",
+              "Lewat bangun pagi menyebabkan terlepas solat Subuh dan menjadi pemalas."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 3,
+        "title": "Adab Berkenderaan",
+        "components": [
+          {
+            "id": "akhlak-3-1",
+            "componentNum": "3.1",
+            "title": "Adab Sebelum dan Ketika Menaiki Kenderaan",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Memastikan kenderaan yang ingin dinaiki berada dalam keadaan selamat dan baik.",
+              "Beratur dengan sabar tanpa berebut-rebut ketika menaiki kenderaan awam.",
+              "Melangkah masuk ke dalam kenderaan menggunakan kaki kanan terlebih dahulu dan membaca Bismillah."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "akhlak-3-2",
+            "componentNum": "3.2",
+            "title": "Doa Naik Kenderaan",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Doa Naik Kenderaan: \"Subhanal-lazi sakh-khara lana haza wa ma kunna lahu muqrinin, wa inna ila rabbina lamunqalibun\".",
+              "Doa ini bermaksud: Maha Suci Allah yang telah memudahkan kenderaan ini untuk kami, sedang kami sendiri tiada upaya, dan sesungguhnya kami akan kembali kepada Tuhan kami."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "ordering",
+              "fill-in-the-blanks"
+            ]
+          },
+          {
+            "id": "akhlak-3-3",
+            "componentNum": "3.3",
+            "title": "Adab Semasa di Dalam Perjalanan",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Duduk dengan senyap, tenang, memakai tali pinggang keledar, dan mematuhi undang-undang.",
+              "Mengucapkan salam kepada pemandu atau rakan penumpang di dalam kenderaan.",
+              "Tidak membuat bising, tidak bergurau kasar, dan tidak mencampakkan sampah keluar dari tingkap kenderaan."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-3-4",
+            "componentNum": "3.4",
+            "title": "Fadhilah Beradab Ketika Berkenderaan",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Mendapat perlindungan, keselamatan, dan rahmat daripada Allah sepanjang musafir.",
+              "Perjalanan menjadi tenang, lancar, dan sampai ke destinasi dengan selamat.",
+              "Mewujudkan suasana harmoni dan hormat-menghormati sesama pengguna jalan raya yang lain."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-3-5",
+            "componentNum": "3.5",
+            "title": "Akibat Tidak Beradab Ketika Berkenderaan",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Boleh menyebabkan berlaku kemalangan jalan raya yang membahayakan nyawa sendiri dan orang lain.",
+              "Perjalanan tidak diberkati oleh Allah SWT dan dipenuhi rasa bimbang atau gelisah.",
+              "Mengganggu tumpuan pemandu serta menyusahkan penumpang lain."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 4,
+        "title": "Adab di Masjid",
+        "components": [
+          {
+            "id": "akhlak-4-1",
+            "componentNum": "4.1",
+            "title": "Adab Masuk Masjid",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Memakai pakaian yang bersih, suci, menutup aurat dengan sempurna, dan memakai wangian (bagi lelaki).",
+              "Melangkah masuk ke dalam masjid dengan kaki kanan terlebih dahulu sambil membaca doa masuk masjid.",
+              "Berniat iktikaf di dalam masjid dan melakukan solat sunat Tahiyyatul Masjid dua rakaat sebelum duduk."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          },
+          {
+            "id": "akhlak-4-2",
+            "componentNum": "4.2",
+            "title": "Adab Semasa di Dalam Masjid",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Duduk dengan tenang menghadap ke arah Kiblat di saf (barisan) hadapan yang kosong.",
+              "Membaca Al-Quran, berzikir, berselawat, atau mendengar kuliah dengan penuh perhatian.",
+              "Dilarang membuat bising, dilarang berlari-lari, dan dilarang mengganggu orang lain yang sedang bersolat."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-4-3",
+            "componentNum": "4.3",
+            "title": "Adab Keluar Masjid",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Melangkah keluar dari masjid dengan mendahulukan kaki kiri terlebih dahulu.",
+              "Membaca doa keluar masjid dengan penuh khusyuk dan harapan mendapat limpah kurnia Allah.",
+              "Mengambil kasut atau selipar di rak dengan tertib, kemas, dan tidak berebut-rebut."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-4-4",
+            "componentNum": "4.4",
+            "title": "Doa Masuk dan Keluar Masjid",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Doa Masuk Masjid: \"Allahumma-ghfirli zunubi waftah li abwaba rahmatik\" (Ya Allah, ampunilah dosaku dan bukakanlah pintu-pintu rahmat-Mu).",
+              "Doa Keluar Masjid: \"Allahumma-ghfirli zunubi waftah li abwaba fadlik\" (Ya Allah, ampunilah dosaku dan bukakanlah pintu-pintu kelebihan-Mu)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "matching",
+              "fill-in-the-blanks"
+            ]
+          },
+          {
+            "id": "akhlak-4-5",
+            "componentNum": "4.5",
+            "title": "Fadhilah Beradab di Masjid",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Mendapat pahala ibadah yang besar serta dilipat gandakan oleh Allah SWT.",
+              "Jiwa dan minda menjadi tenang, damai, dan bersih daripada perasaan mazmumah (buruk).",
+              "Membina perpaduan, kemesraan, dan mengeratkan ukhuwah (persaudaraan) sesama umat Islam."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-4-6",
+            "componentNum": "4.6",
+            "title": "Akibat Tidak Beradab di Masjid",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Melakukan dosa kerana mengganggu keselesaan dan ketenangan orang lain beribadat.",
+              "Rumah ibadat kelihatan bising, kotor, tidak terurus, dan hilang kemuliaannya.",
+              "Menyebabkan kemarahan jemaah lain dan dipandang serong oleh masyarakat."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 5,
+        "title": "Adab Belajar",
+        "components": [
+          {
+            "id": "akhlak-5-1",
+            "componentNum": "5.1",
+            "title": "Adab Ketika Belajar",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Memasang niat belajar yang ikhlas semata-mata kerana Allah SWT.",
+              "Duduk dengan tegak, sopan, sedia dengan peralatan menulis, dan menumpukan perhatian kepada guru.",
+              "Sentiasa mematuhi, menghormati, dan mendengar setiap nasihat yang diberikan oleh guru.",
+              "Meminta izin dengan mengangkat tangan sebelum bercakap atau jika mahu ke tandas."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "akhlak-5-2",
+            "componentNum": "5.2",
+            "title": "Doa Sebelum dan Selepas Belajar",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Doa Belajar: \"Allahummaf-tah 'alaina hikmataka wan-syur 'alaina min khaza-ini rahmatika ya arhamar-rahimin\".",
+              "Doa Penerang Hati: \"Rabbi-syrahli sadri wa yassirli amri wah-lul 'uqdatan min lisani yafqahu qauli\".",
+              "Mengucapkan kesyukuran seperti membaca \"Alhamdulillah\" sebaik sahaja selesai kelas."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "fill-in-the-blanks",
+              "ordering"
+            ]
+          },
+          {
+            "id": "akhlak-5-3",
+            "componentNum": "5.3",
+            "title": "Fadhilah Beradab Ketika Belajar",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Ilmu yang dipelajari mendapat berkat, mudah diingati, dan lambat lupa.",
+              "Disayangi, dihormati, dan mendapat doa restu daripada guru serta rakan sekelas.",
+              "Membantu murid menjadi seorang yang cemerlang, berilmu luas, dan berakhlak mulia."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-5-4",
+            "componentNum": "5.4",
+            "title": "Akibat Tidak Beradab Ketika Belajar",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Sukar memahami apa yang diajar, pelajaran menjadi sia-sia, dan mudah lupa.",
+              "Dibenci oleh rakan-rakan, dimurkai Allah, serta guru menjadi tawar hati untuk mengajar.",
+              "Mengalami kegagalan dalam peperiksaan dan menjadi insan yang rugi masa depannya."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 6,
+        "title": "Adab dengan Mushaf Al-Quran",
+        "components": [
+          {
+            "id": "akhlak-6-1",
+            "componentNum": "6.1",
+            "title": "Adab Membawa Mushaf Al-Quran",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Memastikan diri berada dalam keadaan suci daripada hadas kecil/besar dan sudah berwuduk.",
+              "Memegang dan memeluk Al-Quran dengan cermat menggunakan tangan kanan.",
+              "Membawa mushaf Al-Quran dengan mengangkatnya tinggi rapat ke dada sebagai tanda memuliakannya.",
+              "Jangan sekali-kali mengheret, melempar, atau meletakkan Al-Quran di paras kaki."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "akhlak-6-2",
+            "componentNum": "6.2",
+            "title": "Adab Membaca Al-Quran",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Duduk dengan sopan menghadap ke arah Kiblat dan menutup aurat dengan sempurna.",
+              "Memulakan bacaan dengan memohon perlindungan Allah (I'stiazah) dan membaca Basmalah.",
+              "Membaca dengan khusyuk, tajwid yang betul, tartil (perlahan-lahan), dan tenang."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-6-3",
+            "componentNum": "6.3",
+            "title": "Adab Menyimpan Mushaf Al-Quran",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Menutup semula mushaf dengan lembut dan kemas sebaik sahaja selesai membacanya.",
+              "Menyimpan di tempat yang tinggi, bersih, dan jauh daripada jangkauan kanak-kanak kecil.",
+              "Dilarang sama sekali meletakkan buku-buku lain atau benda-benda biasa di atas mushaf Al-Quran."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-6-4",
+            "componentNum": "6.4",
+            "title": "Fadhilah Beradab dengan Mushaf Al-Quran",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Jiwa kita akan sentiasa berasa tenang, tenteram, lapang dada, dan bahagia.",
+              "Mendapat ganjaran pahala yang amat banyak bagi setiap huruf yang dibaca.",
+              "Al-Quran akan menjadi syafaat (penolong) dan pembela kita di hari akhirat kelak."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-6-5",
+            "componentNum": "6.5",
+            "title": "Akibat Tidak Beradab dengan Mushaf Al-Quran",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Berdosa besar kerana memperlekehkan keagungan wahyu dan kalam Allah SWT.",
+              "Jiwa menjadi sempit, mudah risau, gelisah, dan hati menjadi keras.",
+              "Kehidupan ditarik keberkatan dan tidak mendapat keredaan daripada Allah SWT."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 7,
+        "title": "Adab Memelihara Harta Benda Awam",
+        "components": [
+          {
+            "id": "akhlak-7-1",
+            "componentNum": "7.1",
+            "title": "Pengertian Harta Benda Awam",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Harta benda awam ialah segala kemudahan, tempat, atau alatan yang disediakan untuk kegunaan bersama.",
+              "Contoh kemudahan awam: Tandas awam, pondok bas, telefon awam, dan taman permainan.",
+              "Ia merupakan tanggungjawab kita bersama-sama untuk memelihara dan menjaganya."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "akhlak-7-2",
+            "componentNum": "7.2",
+            "title": "Adab Menggunakan Harta Benda Awam",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Menggunakan kemudahan awam dengan cermat, penuh berhati-hati, dan mengikut peraturan.",
+              "Sentiasa menjaga kebersihannya selepas digunakan (contohnya mengepam tandas awam).",
+              "Tidak melakukan vandalisme seperti menconteng dinding, mematahkan buaian, atau membuang sampah merata-rata."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-7-3",
+            "componentNum": "7.3",
+            "title": "Fadhilah Beradab Menggunakan Harta Benda Awam",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Kemudahan tersebut dapat digunakan lebih lama, bersih, ceria, dan selamat dinikmati.",
+              "Menjimatkan perbelanjaan negara daripada membazir untuk kerja pembaikan kerosakan.",
+              "Memudahkan urusan harian semua orang di dalam sesebuah komuniti atau masyarakat."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "akhlak-7-4",
+            "componentNum": "7.4",
+            "title": "Akibat Tidak Memelihara Harta Benda Awam",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Kemudahan awam menjadi rosak, musnah, kotor, dan tidak boleh dimanfaatkan lagi.",
+              "Menyusahkan orang ramai yang memerlukan serta menjejaskan imej negara.",
+              "Membazirkan wang rakyat untuk kos membaiki kerosakan yang dilakukan dengan sengaja."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bahasaArab",
+    "name": "Bahasa Arab",
+    "lessons": [
+      {
+        "lessonNum": 1,
+        "title": "اَلْعَدَدُ وَالْأَرْقَامُ (Nombor dan Bilangan 101 - 200)",
+        "components": [
+          {
+            "id": "bahasaArab-1-1",
+            "componentNum": "1.1",
+            "title": "Sebutan dan Kenalan Nombor (101 - 110)",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Jom kenal nombor 101 hingga 110 dalam angka Arab dan perkataan!",
+              "Kita sebut nombor ratus dahulu, kemudian baru nombor sa di belakangnya.",
+              "*Contoh*: \"Miah\" bermaksud seratus, dan kita tambah huruf \"wa\" (dan) diikuti nombor sa di belakangnya."
+            ],
+            "vocab": [
+              {
+                "arabic": "١٠١ - مِائَةٌ وَوَاحِدٌ",
+                "transliteration": "*Miah wa wahid*",
+                "malay": "101 (Seratus satu)"
+              },
+              {
+                "arabic": "١٠٢ - مِائَةٌ وَاثْنَانِ",
+                "transliteration": "*Miah wa ithnan*",
+                "malay": "102 (Seratus dua)"
+              },
+              {
+                "arabic": "١٠٣ - مِائَةٌ وَثَلَاثَةٌ",
+                "transliteration": "*Miah wa thalathah*",
+                "malay": "103 (Seratus tiga)"
+              },
+              {
+                "arabic": "١٠٤ - مِائَةٌ وَأَرْبَعَةٌ",
+                "transliteration": "*Miah wa arba'ah*",
+                "malay": "104 (Seratus empat)"
+              },
+              {
+                "arabic": "١٠٥ - مِائَةٌ وَخَمْسَةٌ",
+                "transliteration": "*Miah wa khamsah*",
+                "malay": "105 (Seratus lima)"
+              },
+              {
+                "arabic": "١٠٦ - مِائَةٌ وَسِتَّةٌ",
+                "transliteration": "*Miah wa sittah*",
+                "malay": "106 (Seratus enam)"
+              },
+              {
+                "arabic": "١٠٧ - مِائَةٌ وَسَبْعَةٌ",
+                "transliteration": "*Miah wa sab'ah*",
+                "malay": "107 (Seratus tujuh)"
+              },
+              {
+                "arabic": "١٠٨ - مِائَةٌ وَثَمَانِيَةٌ",
+                "transliteration": "*Miah wa thamaniyah*",
+                "malay": "108 (Seratus lapan)"
+              },
+              {
+                "arabic": "١٠٩ - مِائَةٌ وَتِسْعَةٌ",
+                "transliteration": "*Miah wa tis'ah*",
+                "malay": "109 (Seratus sembilan)"
+              },
+              {
+                "arabic": "١١٠ - مِائَةٌ وَعَشَرَةٌ",
+                "transliteration": "*Miah wa 'asharah*",
+                "malay": "110 (Seratus sepuluh)"
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "bahasaArab-1-2",
+            "componentNum": "1.2",
+            "title": "Urutan Nombor (111 - 116) dan Kosa Kata Urusan Harian",
+            "contentType": "Tatabahasa",
+            "flashcards": [
+              "Mari susun nombor belasan dari 111 hingga 116 mengikut urutan yang betul.",
+              "Selain itu, jom kita belajar perkataan penting yang selalu digunakan dalam urusan seharian di sekolah."
+            ],
+            "vocab": [
+              {
+                "arabic": "١١١ - مِائَةٌ وَأَحَدَ عَشَرَ",
+                "transliteration": "*Miah wa ahada 'ashar*",
+                "malay": "111 (Seratus sebelas)"
+              },
+              {
+                "arabic": "١١٢ - مِائَةٌ وَاثْنَا عَشَرَ",
+                "transliteration": "*Miah wa ithna 'ashar*",
+                "malay": "112 (Seratus dua belas)"
+              },
+              {
+                "arabic": "١١٣ - مِائَةٌ وَثَلَاثَةَ عَشَرَ",
+                "transliteration": "*Miah wa thalathata 'ashar*",
+                "malay": "113 (Seratus tiga belas)"
+              },
+              {
+                "arabic": "١١٤ - مِائَةٌ وَأَرْبَعَةَ عَشَرَ",
+                "transliteration": "*Miah wa arba'ata 'ashar*",
+                "malay": "114 (Seratus empat belas)"
+              },
+              {
+                "arabic": "١١٥ - مِائَةٌ وَخَمْسَةَ عَشَرَ",
+                "transliteration": "*Miah wa khamsata 'ashar*",
+                "malay": "115 (Seratus lima belas)"
+              },
+              {
+                "arabic": "١١٦ - مِائَةٌ وَسِتَّةَ عَشَرَ",
+                "transliteration": "*Miah wa sittata 'ashar*",
+                "malay": "116 (Seratus enam belas)"
+              },
+              {
+                "arabic": "اَلشَّهْرُ",
+                "transliteration": "*Al-Shahr*",
+                "malay": "Bulan (kalendar)"
+              },
+              {
+                "arabic": "اَلثَّوْبُ",
+                "transliteration": "*Al-Thawb*",
+                "malay": "Baju / Pakaian"
+              },
+              {
+                "arabic": "اَلْإِيْصَالُ",
+                "transliteration": "*Al-Iisal*",
+                "malay": "Resit"
+              },
+              {
+                "arabic": "اَلرُّسُوْمُ",
+                "transliteration": "*Al-Rusum*",
+                "malay": "Yuran"
+              },
+              {
+                "arabic": "سِعْرُهُ مِائَةٌ وَعِشْرُوْنَ رِنْجِيْتًا",
+                "transliteration": "*Si'ruhu miah wa 'ishrun ringjitan*",
+                "malay": "Harganya 120 Ringgit"
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "ordering"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 2,
+        "title": "اَلْأَلْوَانُ (Warna-warna)",
+        "components": [
+          {
+            "id": "bahasaArab-2-1",
+            "componentNum": "2.1",
+            "title": "Kenali Warna Asas",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Mari belajar warna-warna indah di sekeliling kita dalam Bahasa Arab!",
+              "Jom sebut nama warna kegemaran anda berulang kali dengan jelas bersama rakan-rakan."
+            ],
+            "vocab": [
+              {
+                "arabic": "أَحْمَرُ",
+                "transliteration": "*Ahmar*",
+                "malay": "Merah"
+              },
+              {
+                "arabic": "أَزْرَقُ",
+                "transliteration": "*Azraq*",
+                "malay": "Biru"
+              },
+              {
+                "arabic": "أَخْضَرُ",
+                "transliteration": "*Akhdar*",
+                "malay": "Hijau"
+              },
+              {
+                "arabic": "أَصْفَرُ",
+                "transliteration": "*Asfar*",
+                "malay": "Kuning"
+              },
+              {
+                "arabic": "أَبْيَضُ",
+                "transliteration": "*Abyad*",
+                "malay": "Putih"
+              },
+              {
+                "arabic": "أَسْوَدُ",
+                "transliteration": "*Aswad*",
+                "malay": "Hitam"
+              },
+              {
+                "arabic": "بُرْتُقَالِيٌّ",
+                "transliteration": "*Burtuqali*",
+                "malay": "Jingga (Oren)"
+              },
+              {
+                "arabic": "وَرْدِيٌّ",
+                "transliteration": "*Wardi*",
+                "malay": "Merah jambu"
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 3,
+        "title": "اَلْأَلْعَابُ الرِّيَاضِيَّةُ (Sukan dan Permainan)",
+        "components": [
+          {
+            "id": "bahasaArab-3-1",
+            "componentNum": "3.1",
+            "title": "Nama-nama Sukan Berbola",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Banyak permainan seronok yang menggunakan bola!",
+              "Di sekolah kita sering bermain pelbagai jenis sukan berbola untuk menyihatkan badan."
+            ],
+            "vocab": [
+              {
+                "arabic": "كُرَةُ الْقَدَمِ",
+                "transliteration": "*Kuratul Qadam*",
+                "malay": "Bola sepak"
+              },
+              {
+                "arabic": "كُرَةُ الرِّيْشَةِ",
+                "transliteration": "*Kuratul Risyah*",
+                "malay": "Badminton"
+              },
+              {
+                "arabic": "كُرَةُ السَّلَّةِ",
+                "transliteration": "*Kuratul Sallah*",
+                "malay": "Bola keranjang"
+              },
+              {
+                "arabic": "كُرَةُ الطَّاوِلَةِ",
+                "transliteration": "*Kuratul Tawilah*",
+                "malay": "Ping pong"
+              },
+              {
+                "arabic": "كُرَةُ الْيَدِ",
+                "transliteration": "*Kuratul Yad*",
+                "malay": "Bola baling"
+              },
+              {
+                "arabic": "كُرَةُ الطَّائِرَةِ",
+                "transliteration": "*Kuratul Tha'irah*",
+                "malay": "Bola tampar"
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "bahasaArab-3-2",
+            "componentNum": "3.2",
+            "title": "Jenis Sukan Olahraga, Ketangkasan, dan Sunnah",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Jom kenali sukan yang menguji ketangkasan fizikal dan minda!",
+              "Antaranya ialah sukan sunnah yang digalakkan oleh Nabi Muhammad SAW."
+            ],
+            "vocab": [
+              {
+                "arabic": "اَلْجَرْيُ",
+                "transliteration": "*Al-Jaryu*",
+                "malay": "Berlari (Olahraga)"
+              },
+              {
+                "arabic": "اَلسِّبَاحَةُ",
+                "transliteration": "*As-Sibahah*",
+                "malay": "Berenang"
+              },
+              {
+                "arabic": "اَلرِّمَايَةُ",
+                "transliteration": "*Ar-Rimayah*",
+                "malay": "Memanah"
+              },
+              {
+                "arabic": "رُكُوْبُ الْخَيْلِ",
+                "transliteration": "*Rukubul Khail*",
+                "malay": "Menunggang kuda"
+              },
+              {
+                "arabic": "اَلْجُوْدُوْ",
+                "transliteration": "*Al-Judu*",
+                "malay": "Judo"
+              },
+              {
+                "arabic": "اَلْمُصَارَعَةُ",
+                "transliteration": "*Al-Musara'ah*",
+                "malay": "Gusti / Tompok"
+              },
+              {
+                "arabic": "اَلشَّطْرَنْج",
+                "transliteration": "*Asy-Syatranj*",
+                "malay": "Catur (Sukan minda)"
+              },
+              {
+                "arabic": "fill-in-the-blanks (Sebab: Melengkapkan ejaan huruf yang hilang bagi nama sukan olahraga)",
+                "transliteration": "",
+                "malay": ""
+              }
+            ],
+            "surahText": [],
+            "questionTypes": []
+          },
+          {
+            "id": "bahasaArab-3-3",
+            "componentNum": "3.3",
+            "title": "Membina Ayat Pendek dan Dialog Sukan",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Mari kita berlatih bercakap dan menjawab soalan ringkas tentang sukan kegemaran kita!"
+            ],
+            "vocab": [
+              {
+                "arabic": "يَلْعَبُ",
+                "transliteration": "*Yal'abu*",
+                "malay": "Dia (lelaki) sedang bermain"
+              },
+              {
+                "arabic": "اَلتِّلْمِيْذُ",
+                "transliteration": "*At-Tilmizh*",
+                "malay": "Murid (lelaki)"
+              },
+              {
+                "arabic": "أَيْنَ",
+                "transliteration": "*Ayna*",
+                "malay": "Di mana (Kata tanya)"
+              },
+              {
+                "arabic": "تَسْبَحُ",
+                "transliteration": "*Tasbahu*",
+                "malay": "Kamu (lelaki) sedang berenang"
+              },
+              {
+                "arabic": "فِي",
+                "transliteration": "*Fi*",
+                "malay": "Di / Di dalam"
+              },
+              {
+                "arabic": "اَلْمَسْبَحُ",
+                "transliteration": "*Al-Masbah*",
+                "malay": "Kolam renang"
+              },
+              {
+                "arabic": "هِوَايَتِي",
+                "transliteration": "*Hiwayati*",
+                "malay": "Hobi saya"
+              },
+              {
+                "arabic": "اَلْمُفَضَّلَةُ",
+                "transliteration": "*Al-Mufaddalah*",
+                "malay": "Kegemaran / Pilihan"
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "ordering",
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 4,
+        "title": "اَلْمَلَابِسُ (Pakaian)",
+        "components": [
+          {
+            "id": "bahasaArab-4-1",
+            "componentNum": "4.1",
+            "title": "Jenis Pakaian Utama dan Penutup Kepala",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Mari kenali pakaian yang kita pakai setiap hari untuk menutup aurat dengan sopan dan kemas."
+            ],
+            "vocab": [
+              {
+                "arabic": "قَمِيْصٌ",
+                "transliteration": "*Qamis*",
+                "malay": "Kemeja"
+              },
+              {
+                "arabic": "سِرْوَالٌ",
+                "transliteration": "*Sirwal*",
+                "malay": "Seluar"
+              },
+              {
+                "arabic": "ثَوْبٌ",
+                "transliteration": "*Thawb*",
+                "malay": "Baju / Jubah"
+              },
+              {
+                "arabic": "خِمَارٌ",
+                "transliteration": "*Khimar*",
+                "malay": "Tudung"
+              },
+              {
+                "arabic": "قَلَنْسُوَةٌ",
+                "transliteration": "*Qalansuwah*",
+                "malay": "Kopiah"
+              },
+              {
+                "arabic": "عِمَامَةٌ",
+                "transliteration": "*'Imamah*",
+                "malay": "Serban"
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "bahasaArab-4-2",
+            "componentNum": "4.2",
+            "title": "Aksesori dan Kelengkapan Diri",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Apabila memakai pakaian lengkap, kita juga menggunakan penutup kaki serta aksesori lain yang berkaitan.",
+              "Sentiasa ingat pesanan agama supaya menjaga kebersihan pakaian dan aurat!"
+            ],
+            "vocab": [
+              {
+                "arabic": "جَوْرَبٌ",
+                "transliteration": "*Jawrab*",
+                "malay": "Stoking"
+              },
+              {
+                "arabic": "حِذَاءٌ",
+                "transliteration": "*Hiza'*",
+                "malay": "Kasut"
+              },
+              {
+                "arabic": "نَعْلٌ",
+                "transliteration": "*Na'l*",
+                "malay": "Selipar"
+              },
+              {
+                "arabic": "حِزَامٌ",
+                "transliteration": "*Hizam*",
+                "malay": "Tali pinggang"
+              },
+              {
+                "arabic": "مِنْشَفَةٌ",
+                "transliteration": "*Minsyafah*",
+                "malay": "Tuala"
+              },
+              {
+                "arabic": "إِزَارٌ",
+                "transliteration": "*Izar*",
+                "malay": "Kain sarung"
+              },
+              {
+                "arabic": "قُمَاشٌ",
+                "transliteration": "*Qumasy*",
+                "malay": "Kain"
+              },
+              {
+                "arabic": "نَظِّفْ ثِيَابَكَ",
+                "transliteration": "*Nazzif thiyabaka*",
+                "malay": "Bersihkan pakaianmu!"
+              },
+              {
+                "arabic": "اُسْتُرْ عَوْرَتَكَ",
+                "transliteration": "*Ustur 'awrataka*",
+                "malay": "Tutuplah auratmu!"
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 5,
+        "title": "اَلْخَضْرَاوَاتُ (Sayur-sayuran)",
+        "components": [
+          {
+            "id": "bahasaArab-5-1",
+            "componentNum": "5.1",
+            "title": "Amalan Makan Sayur-sayuran",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Makan sayur-sayuran segar setiap hari sangat baik untuk membekalkan vitamin dan menguatkan antibodi badan kita!"
+            ],
+            "vocab": [
+              {
+                "arabic": "طَمَاطِمُ",
+                "transliteration": "*Tamatim*",
+                "malay": "Tomato"
+              },
+              {
+                "arabic": "بَاطَاطَا",
+                "transliteration": "*Batata*",
+                "malay": "Kentang"
+              },
+              {
+                "arabic": "جَزَرٌ",
+                "transliteration": "*Jazar*",
+                "malay": "Lobak merah"
+              },
+              {
+                "arabic": "خِيَارٌ",
+                "transliteration": "*Khiyar*",
+                "malay": "Timun"
+              },
+              {
+                "arabic": "بَاذِنْجَانٌ",
+                "transliteration": "*Bazinjan*",
+                "malay": "Terung"
+              },
+              {
+                "arabic": "بَصَلٌ",
+                "transliteration": "*Basal*",
+                "malay": "Bawang"
+              },
+              {
+                "arabic": "فِلْفِلٌ",
+                "transliteration": "*Filfil*",
+                "malay": "Cili / Lada"
+              },
+              {
+                "arabic": "كُرُنْبٌ",
+                "transliteration": "*Kurunb*",
+                "malay": "Kubis"
+              },
+              {
+                "arabic": "اَلْخَضْرَاوَاتُ",
+                "transliteration": "*Al-Khadrawat*",
+                "malay": "Sayur-sayuran"
+              },
+              {
+                "arabic": "طَازِجَةٌ",
+                "transliteration": "*Tazijah*",
+                "malay": "Segar"
+              },
+              {
+                "arabic": "أَكْثِرْ تَنَاوُلَ اَلْخَضْرَاوَاتِ",
+                "transliteration": "*Akthir tanawulal khadrawat*",
+                "malay": "Banyakkanlah makan sayur-sayuran!"
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 6,
+        "title": "اَلْمَأْكُولَاتُ وَالْمَشْرُوبَاتُ (Makanan dan Minuman)",
+        "components": [
+          {
+            "id": "bahasaArab-6-1",
+            "componentNum": "6.1",
+            "title": "Adab dan Istilah Pemakanan",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Kita perlu membezakan istilah makanan dan minuman, serta mengamalkan adab makan mengikut sunnah seperti dilarang membazir."
+            ],
+            "vocab": [
+              {
+                "arabic": "اَلْمَأْكُولَاتُ",
+                "transliteration": "*Al-Ma'kulat*",
+                "malay": "Makanan (Perkara yang dimakan)"
+              },
+              {
+                "arabic": "اَلْمَشْرُوبَاتُ",
+                "transliteration": "*Al-Masyrubat*",
+                "malay": "Minuman (Perkara yang diminum)"
+              },
+              {
+                "arabic": "خُبْزٌ",
+                "transliteration": "*Khubz*",
+                "malay": "Roti"
+              },
+              {
+                "arabic": "أَرُزٌّ",
+                "transliteration": "*Aruzz*",
+                "malay": "Nasi"
+              },
+              {
+                "arabic": "دَجَاجٌ",
+                "transliteration": "*Dajaj*",
+                "malay": "Ayam"
+              },
+              {
+                "arabic": "لَحْمٌ",
+                "transliteration": "*Lahm*",
+                "malay": "Daging"
+              },
+              {
+                "arabic": "سَمَكٌ",
+                "transliteration": "*Samak*",
+                "malay": "Ikan"
+              },
+              {
+                "arabic": "بَيْضٌ",
+                "transliteration": "*Bayd*",
+                "malay": "Telur"
+              },
+              {
+                "arabic": "كَعْكٌ",
+                "transliteration": "*Ka'k*",
+                "malay": "Kek / Kuih"
+              },
+              {
+                "arabic": "مَاءٌ",
+                "transliteration": "*Ma'*",
+                "malay": "Air (mineral/kosong)"
+              },
+              {
+                "arabic": "حَلِيْبٌ",
+                "transliteration": "*Halib*",
+                "malay": "Susu"
+              },
+              {
+                "arabic": "شَايٌ",
+                "transliteration": "*Syay*",
+                "malay": "Teh"
+              },
+              {
+                "arabic": "قَهْوَةٌ",
+                "transliteration": "*Qahwah*",
+                "malay": "Kopi"
+              },
+              {
+                "arabic": "عَصِيْرٌ",
+                "transliteration": "*'Asir*",
+                "malay": "Jus buah"
+              },
+              {
+                "arabic": "لَا تُبَذِّرْ فِي طَعَامِكُمْ",
+                "transliteration": "*La tubazzir fi ta'amikum*",
+                "malay": "Janganlah membazir dalam makanan kamu!"
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 7,
+        "title": "اَلْفَوَاكِهُ وَالثِّمَارُ (Buah-buahan)",
+        "components": [
+          {
+            "id": "bahasaArab-7-1",
+            "componentNum": "7.1",
+            "title": "Nama Buah-buahan Tempatan dan Antarabangsa",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Mari bersyukur dengan buah-buahan ciptaan Allah yang manis, segar, dan lazat!",
+              "Ada buah tempatan di negara kita Malaysia dan ada juga buah dari luar negara."
+            ],
+            "vocab": [
+              {
+                "arabic": "مَوْزٌ",
+                "transliteration": "*Mawz*",
+                "malay": "Pisang"
+              },
+              {
+                "arabic": "بِطِّيْخٌ",
+                "transliteration": "*Bittikh*",
+                "malay": "Tembikai"
+              },
+              {
+                "arabic": "دُوْرِيَانٌ",
+                "transliteration": "*Duriyan*",
+                "malay": "Durian"
+              },
+              {
+                "arabic": "رَامْبُوْتَانْ",
+                "transliteration": "*Rambutan*",
+                "malay": "Rambutan"
+              },
+              {
+                "arabic": "بَابَايَا",
+                "transliteration": "*Babaya*",
+                "malay": "Betik"
+              },
+              {
+                "arabic": "مَانْجُو",
+                "transliteration": "*Manju*",
+                "malay": "Mangga"
+              },
+              {
+                "arabic": "جَوَّافَةٌ",
+                "transliteration": "*Jawwafah*",
+                "malay": "Jambu batu"
+              },
+              {
+                "arabic": "أَنَانَاسٌ",
+                "transliteration": "*Ananas*",
+                "malay": "Nanas"
+              },
+              {
+                "arabic": "بُرْتُقَالٌ",
+                "transliteration": "*Burtuqal*",
+                "malay": "Oren"
+              },
+              {
+                "arabic": "عِنَبٌ",
+                "transliteration": "*'Inab*",
+                "malay": "Anggur"
+              },
+              {
+                "arabic": "تُفَّاحَةٌ",
+                "transliteration": "*Tuffahah*",
+                "malay": "Epal"
+              },
+              {
+                "arabic": "فَاكِهَةُ النَّجْمَةِ",
+                "transliteration": "*Fakihatun Najmah*",
+                "malay": "Belimbing"
+              },
+              {
+                "arabic": "فَرَاوْلَةٌ",
+                "transliteration": "*Farawlah*",
+                "malay": "Strawberi"
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "bahasaArab-7-2",
+            "componentNum": "7.2",
+            "title": "Sifat Ayat dan Rasa Buah-buahan",
+            "contentType": "Tatabahasa",
+            "flashcards": [
+              "Jom belajar cara membina ayat ringkas untuk menerangkan sifat, saiz, dan kelazatan rasa sesuatu buah."
+            ],
+            "vocab": [
+              {
+                "arabic": "حُلْوٌ",
+                "transliteration": "*Hulwun*",
+                "malay": "Manis"
+              },
+              {
+                "arabic": "حَامِضٌ / حَامِضَةٌ",
+                "transliteration": "*Hamidun / Hamidah*",
+                "malay": "Masam"
+              },
+              {
+                "arabic": "لَذِيْذٌ",
+                "transliteration": "*Lazizun*",
+                "malay": "Sedap / Lazat"
+              },
+              {
+                "arabic": "كَبِيْرٌ / كَبِيْرَةٌ",
+                "transliteration": "*Kabir / Kabirah*",
+                "malay": "Besar"
+              },
+              {
+                "arabic": "صَغِيْرٌ / صَغِيْرَةٌ",
+                "transliteration": "*Saghir / Saghirah*",
+                "malay": "Kecil"
+              },
+              {
+                "arabic": "تَشْتَرِي",
+                "transliteration": "*Tasytari*",
+                "malay": "Dia (perempuan) sedang membeli"
+              },
+              {
+                "arabic": "اَلْأُمُّ",
+                "transliteration": "*Al-Umm*",
+                "malay": "Ibu"
+              },
+              {
+                "arabic": "*Contoh Ayat:* اَلْمَوْزُ حُلْوٌ",
+                "transliteration": "*Al-Mawzu hulwun*",
+                "malay": "Pisang itu manis."
+              },
+              {
+                "arabic": "*Contoh Ayat:* تَشْتَرِي الْأُمُّ الْأَنَانَاسَ",
+                "transliteration": "*Tasytaril ummul ananas*",
+                "malay": "Ibu membeli nanas."
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "fiqah",
+    "name": "Fiqah",
+    "lessons": [
+      {
+        "lessonNum": 1,
+        "title": "Najis (Kotoran yang Menghalang Ibadah)",
+        "components": [
+          {
+            "id": "fiqah-1-1",
+            "componentNum": "1.1",
+            "title": "Pengertian dan Contoh Najis",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Najis ialah sesuatu benda kotor yang menyebabkan tidak sah ibadah kita seperti solat dan tawaf.",
+              "Sembilan (9) contoh najis utama yang perlu kita tahu ialah:",
+              "Muntah (مونته)",
+              "Arak (ارق)",
+              "Tahi (تاهي)",
+              "Bangkai haiwan (بغكاي حيوان)",
+              "Darah (داره)",
+              "Anjing (انجيغ)",
+              "Nanah (نانه)",
+              "Air kencing (اير كنجيغ)",
+              "Babi (بابي)",
+              "*Tahukah anda*: Bangkai ikan dan belalang adalah bukan najis. Kita boleh makan dan solat jika tersentuh dengannya!"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "fiqah-1-2",
+            "componentNum": "1.2",
+            "title": "Bahagian Najis dan Pengertiannya",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Najis terbahagi kepada tiga (3) bahagian penting:",
+              "Mukhaffafah (مخففة - Ringan): Air kencing kanak-kanak lelaki berumur kurang daripada dua tahun yang hanya minum susu ibu sahaja.",
+              "Mutawassitah (متوسطة - Pertengahan): Najis selain daripada najis mukhaffafah dan najis mughallazah (contoh: muntah, tahi, darah, air kencing biasa, nanah, bangkai).",
+              "Mughallazah (مغلظة - Berat): Anjing dan babi serta keturunan daripada keduanya atau salah satu daripada keduanya."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "fiqah-1-3",
+            "componentNum": "1.3",
+            "title": "Cara Menyucikan Najis Mukhaffafah & Mutawassitah",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Cara Menyucikan Najis Mukhaffafah (Ringan):",
+              "Kenal pasti kedudukan najis.",
+              "Hilangkan najis mukhaffafah tersebut sehingga kering.",
+              "Renjis tempat najis itu dengan menggunakan air mutlak.",
+              "Cara Menyucikan Najis Mutawassitah (Pertengahan):",
+              "Kenal pasti kedudukan najis.",
+              "Hilangkan fizikal najis terlebih dahulu (lap atau buang sisa kotoran).",
+              "Basuh tempat tersebut dengan air mutlak sehingga hilang bau, rasa, dan warna."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "ordering",
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "fiqah-1-4",
+            "componentNum": "1.4",
+            "title": "Cara Menyucikan Najis Mughallazah",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Cara Menyucikan Najis Mughallazah (Berat):",
+              "Kenal pasti kedudukan najis.",
+              "Hilangkan zat najis tersebut terlebih dahulu.",
+              "Basuh tempat terkena najis sebanyak satu (1) kali dengan air bercampur tanah.",
+              "Basuh tempat tersebut sebanyak enam (6) kali dengan air mutlak bersih.",
+              "*Nota*: Tanah yang digunakan untuk menyucikan najis mughallazah tidak boleh bercampur dengan najis lain."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "ordering",
+              "fill-in-the-blanks"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 2,
+        "title": "Hadas (Penghalang Bersuci)",
+        "components": [
+          {
+            "id": "fiqah-2-1",
+            "componentNum": "2.1",
+            "title": "Pengertian Hadas dan Pembahagiannya",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Hadas ialah suatu keadaan maknawi diri seseorang yang menghalangnya daripada melakukan ibadah tertentu (solat, tawaf, dsb).",
+              "Hadas terbahagi kepada dua (2) bahagian:",
+              "Hadas Kecil (حدث كچيل): Keadaan yang mewajibkan seseorang mengambil wuduk untuk mengharuskan ibadah.",
+              "Hadas Besar (حدث بسر): Keadaan yang mewajibkan seseorang mandi wajib untuk mengharuskan ibadah."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "fiqah-2-2",
+            "componentNum": "2.2",
+            "title": "Sebab Berhadas Kecil & Perkara yang Dilarang",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Sebab Berhadas Kecil (Wuduk Terbatal):",
+              "Keluar sesuatu dari kubul atau dubur (air kencing, najis, atau angin/kentut).",
+              "Bersentuh antara kulit lelaki dan perempuan bukan mahram tanpa sebarang lapik.",
+              "Hilang akal (seperti pengsan atau mabuk).",
+              "Tidur yang tidak tetap kedudukan punggungnya.",
+              "Menyentuh kemaluan dengan menggunakan tapak tangan secara terus.",
+              "Perkara yang Dilarang semasa Berhadas Kecil:",
+              "Solat fardu/sunat, Tawaf, Memegang/membawa Al-Quran, dan Sujud Syukur."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "fiqah-2-3",
+            "componentNum": "2.3",
+            "title": "Sebab Berhadas Besar & Perkara yang Dilarang",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Sebab Berhadas Besar (Mandi Wajib Diperlukan):",
+              "Keluar darah haid (perempuan).",
+              "Keluar darah nifas (perempuan).",
+              "Melahirkan anak (wiladah) atau mengalami keguguran.",
+              "Bersetubuh (melakukan hubungan kelamin).",
+              "Keluar air mani (lelaki & perempuan).",
+              "Perkara yang Dilarang semasa Berhadas Besar:",
+              "Solat fardu/sunat, Membaca/menyentuh/membawa Al-Quran, Tawaf di Baitullah, Berhenti/duduk di dalam masjid, Beriktikaf di dalam masjid, dan Berpuasa (khusus bagi perempuan dalam haid dan nifas)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 3,
+        "title": "Mandi Wajib (Mandi Fardu)",
+        "components": [
+          {
+            "id": "fiqah-3-1",
+            "componentNum": "3.1",
+            "title": "Pengertian, Dalil dan Sebab Mandi Wajib",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Pengertian: Mandi wajib ialah mengalir dan meratakan air mutlak ke seluruh anggota badan dengan disertai niat mandi wajib.",
+              "Dalil Mandi Wajib (Surah Al-Ma'idah: 6):",
+              "*Arab*: وَإِن كُنتُمْ جُنُبًا فَاطَّهَّرُوا",
+              "*Rumi*: *Wa-in kuntum junuban fattahharu.*",
+              "*Maksud*: \"Dan jika kamu berjunub (berhadas besar), maka hendaklah kamu bersuci (mandi wajib).\"",
+              "Sebab mandi wajib ialah berlakunya perkara hadas besar (haid, nifas, wiladah/keguguran, bersetubuh, atau keluar mani)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          },
+          {
+            "id": "fiqah-3-2",
+            "componentNum": "3.2",
+            "title": "Rukun Mandi Wajib dan Lafaz Niat",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Rukun Mandi Wajib hanya ada tiga (3) perkara utama sahaja:",
+              "Menghilangkan najis daripada sebarang bahagian badan terlebih dahulu.",
+              "Niat mandi wajib ketika air mula sampai ke kulit badan.",
+              "*Lafaz Niat*: نَوَيْتُ رَفْعَ الْحَدَثِ الْأَكْبَرِ لِلَّهِ تَعَالَى",
+              "*Rumi*: *Nawaitu raf'al hadasil akbari lillahi ta'ala.*",
+              "*Maksud*: \"Sahaja aku mengangkat hadas besar kerana Allah Ta'ala.\"",
+              "Meratakan air mutlak ke seluruh permukaan kulit dan anggota badan (termasuk rambut dan bulu-bulu)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "ordering",
+              "fill-in-the-blanks"
+            ]
+          },
+          {
+            "id": "fiqah-3-3",
+            "componentNum": "3.3",
+            "title": "Amalan Sunat Semasa Mandi Wajib",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Terdapat sebelas (11) amalan sunat yang mendatangkan pahala semasa mandi wajib:",
+              "Membaca \"Bismillahirrahmanirrahim\".",
+              "Membasuh kemaluan dengan tangan kiri.",
+              "Membasuh kedua-dua tangan sebanyak tiga kali.",
+              "Mengambil wuduk dengan sempurna sebelum mandi.",
+              "Membasuh kepala dengan air sebanyak tiga kali serta menyela-nyela (*militi*) rambut dan bulu-bulu yang jarang.",
+              "Mendahulukan anggota badan sebelah kanan.",
+              "Membasuh seluruh anggota badan sebanyak tiga kali.",
+              "Menggosok seluruh permukaan anggota badan.",
+              "Membasuh kaki.",
+              "Membaca doa seperti doa selepas wuduk setelah selesai mandi.",
+              "Melakukan semua langkah ini secara berturutan (*muwalat/berterusan*)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "fiqah-3-4",
+            "componentNum": "3.4",
+            "title": "Proses Langkah Mandi Wajib yang Lengkap",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Urutan proses mandi wajib yang sempurna mengikut ajaran Rasulullah SAW:",
+              "Hilangkan dahulu sebarang najis pada badan.",
+              "Mulakan dengan sebutan \"Bismillahirrahmanirrahim\".",
+              "Basuh kemaluan dengan bersih.",
+              "Basuh kedua-dua belah tangan tiga kali.",
+              "Ambil wuduk dengan sempurna.",
+              "Lafazkan niat mandi wajib berserta menyiram air ke badan.",
+              "Basuh kepala tiga kali sambil meratakan air di celah-celah rambut.",
+              "Dahulukan siraman pada anggota badan sebelah kanan, diikuti kiri.",
+              "Gosok seluruh badan dan pastikan air rata ke celah kulit.",
+              "Berdoa dengan doa selepas berwuduk."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "ordering"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 4,
+        "title": "Mandi-Mandi Sunat (Amalan Kebersihan Ekstra)",
+        "components": [
+          {
+            "id": "fiqah-4-1",
+            "componentNum": "4.1",
+            "title": "Jenis-Jenis Mandi Sunat",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Mandi sunat ialah mandi yang digalakkan bagi tujuan kesucian jasmani dan mengandungi fadhilat pahala yang besar.",
+              "Sembilan (9) jenis mandi sunat utama:",
+              "Mandi sunat hari raya (Aidilfitri dan Aidiladha).",
+              "Mandi sunat kerana mendirikan solat Jumaat.",
+              "Mandi sunat gerhana (matahari atau bulan).",
+              "Mandi sunat kerana masuk agama Islam.",
+              "Mandi sunat selepas memandikan jenazah/mayat.",
+              "Mandi sunat setelah pulih daripada hilang akal (seperti sembuh daripada pengsan/gila).",
+              "Mandi sunat kerana ihram (haji atau umrah).",
+              "Mandi sunat kerana wukuf di padang Arafah.",
+              "Mandi sunat ketika masuk ke kota suci Mekah dan Madinah."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "fiqah-4-2",
+            "componentNum": "4.2",
+            "title": "Proses Mandi Sunat dan Lafaz Niat",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Langkah Proses Mandi Sunat:",
+              "Menghilangkan sebarang najis pada tubuh badan.",
+              "Berniat mandi sunat di dalam hati ketika siraman air pertama menyentuh tubuh.",
+              "*Lafaz Niat*: نَوَيْتُ الغُسْلَ سُنَّةً لِلَّهِ تَعَالَى",
+              "*Rumi*: *Nawaitu ghusla sunnatan lillahi ta'ala.*",
+              "*Maksud*: \"Sahaja aku mandi sunat kerana Allah Ta'ala.\"",
+              "Meratakan air mutlak ke seluruh permukaan anggota badan.",
+              "*Nota*: Kita juga disunatkan mandi sebelum melakukan tawaf di Kaabah dan semasa bermalam di Muzdalifah."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "fill-in-the-blanks",
+              "multiple-choice"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "hafazan",
+    "name": "Hafazan Tahun 2",
+    "lessons": [
+      {
+        "lessonNum": 1,
+        "title": "Surah Al-Fil",
+        "components": [
+          {
+            "id": "hafazan-1-1",
+            "componentNum": "1.1",
+            "title": "Membaca dan Menghafaz Surah Al-Fil",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Surah Al-Fil mempunyai 5 ayat dan diturunkan di kota Mekah.",
+              "Al-Fil bermaksud \"Gajah\". Surah ini mengisahkan tentang Tentera Bergajah yang mahu meruntuhkan Kaabah.",
+              "Jom hafal dengan lancar dan dengung (tajwid) yang betul! Ulang ayat demi ayat bersama guru atau rakan ya."
+            ],
+            "vocab": [],
+            "surahText": [
+              "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+              "أَلَمْ تَرَ كَيْفَ فَعَلَ رَبُّكَ بِأَصْحَابِ الْفِيلِ",
+              "أَلَمْ يَجْعَلْ كَيْدَهُمْ فِي تَضْلِيلٍ",
+              "وَأَرْسَلَ عَلَيْهِمْ طَيْرًا أَبَابِيلَ",
+              "تَرْمِيهِم بِحِجَارَةٍ مِّن سِجِّيلٍ",
+              "فَجَعَلَهُمْ كَعَصْفٍ مَّأْكُولٍ"
+            ],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          },
+          {
+            "id": "hafazan-1-2",
+            "componentNum": "1.2",
+            "title": "Terjemahan dan Maksud Surah Al-Fil",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Allah telah menghantar sekumpulan burung Ababil untuk menghalang tentera bergajah.",
+              "Burung-burung itu melemparkan batu berapi yang sangat panas (Sijjil) kepada musuh.",
+              "Akhirnya, tentera bergajah yang jahat itu musnah dan hancur seperti daun-daun yang dimakan ulat."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "matching",
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "hafazan-1-3",
+            "componentNum": "1.3",
+            "title": "Pengajaran dan Amalan Surah Al-Fil",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Tahukah anda? Nabi Muhammad ﷺ dilahirkan pada \"Tahun Gajah\", iaitu tahun berlakunya peristiwa ini.",
+              "Jom Amalkan! Sentiasa membaca selawat ke atas Nabi: *\"Allahumma salli 'ala Muhammad wa 'ala ali Muhammad\"*.",
+              "Allah sentiasa menjaga keselamatan Kaabah dan agama Islam. Kita tidak perlu takut kerana Allah Maha Berkuasa melindungi kita."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 2,
+        "title": "Surah Al-Humazah",
+        "components": [
+          {
+            "id": "hafazan-2-1",
+            "componentNum": "2.1",
+            "title": "Membaca dan Menghafaz Surah Al-Humazah",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Surah Al-Humazah mempunyai 9 ayat dan diturunkan di Mekah.",
+              "Surah ini sangat penting kerana mengajar kita menjaga lidah dan perangai daripada menyakiti orang lain.",
+              "Mari dengar bacaan yang betul, kemudian ikut dan hafal potongan ayatnya perlahan-lahan!"
+            ],
+            "vocab": [],
+            "surahText": [
+              "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+              "وَيْلٌ لِّكُلِّ هُمَزَةٍ لُّمَزَةٍ",
+              "الَّذِي جَمَعَ مَالًا وَعَدَّدَهُ",
+              "يَحْسَبُ أَنَّ مَالَهُ أَخْلَدَهُ",
+              "كَلَّا لَيُنْبَذَنَّ فِي الْحُطَمَةِ",
+              "وَمَا أَدْرَاكَ مَا الْحُطَمَةُ",
+              "نَارُ اللَّهِ الْمُوقَدَةُ",
+              "الَّتِي تَطَّلِعُ عَلَى الْأَفْئِدَةِ",
+              "إِنَّهَا عَلَيْهِم مُّؤْصَدَةٌ",
+              "فِي عَمَدٍ مُّمَدَّدَةٍ"
+            ],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          },
+          {
+            "id": "hafazan-2-2",
+            "componentNum": "2.2",
+            "title": "Terjemahan dan Maksud Surah Al-Humazah",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Al-Humazah bermaksud pencaci, pengumpat, atau orang yang suka mengejek orang lain.",
+              "Allah memberi amaran kepada orang yang suka mengumpul harta dan bersikap tamak serta sombong.",
+              "Mereka yang bersikap buruk ini akan dihumban ke dalam neraka Al-Hutamah (api Allah yang dinyalakan sehingga membakar hati mereka)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "hafazan-2-3",
+            "componentNum": "2.3",
+            "title": "Pengajaran dan Amalan Surah Al-Humazah",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Tahukah anda? Surah ini diturunkan untuk menenangkan hati orang Islam yang selalu diejek dan dihina oleh orang kafir Quraisy dahulu.",
+              "Jom Amalkan! Sentiasa berdoa memohon perlindungan daripada akhlak yang buruk: *\"Allahumma inni a'udzubika min munkaratil akhlaq\"*.",
+              "Jangan sesekali mengejek atau menggelar rakan-rakan kita dengan panggilan yang tidak baik, ya!"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 3,
+        "title": "Surah Al-'Asr",
+        "components": [
+          {
+            "id": "hafazan-3-1",
+            "componentNum": "3.1",
+            "title": "Membaca dan Menghafaz Surah Al-'Asr",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Surah Al-'Asr mempunyai 3 ayat sahaja. Pendek dan sangat mudah untuk dihafal!",
+              "Al-'Asr bermaksud \"Masa\" atau waktu.",
+              "Cuba hafal surah ini dengan sebutan yang jelas (fashih) dan dengung tajwid yang sempurna."
+            ],
+            "vocab": [],
+            "surahText": [
+              "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+              "وَالْعَصْرِ",
+              "إِنَّ الْإِنسَانَ لَفِي خُسْرٍ",
+              "إِلَّا الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ وَتَوَاصَوْا بِالْحَقِّ وَتَوَاصَوْا بِالصَّبْرِ"
+            ],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          },
+          {
+            "id": "hafazan-3-2",
+            "componentNum": "3.2",
+            "title": "Terjemahan dan Maksud Surah Al-'Asr",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Allah bersumpah dengan \"Masa\" bahawa sebenarnya semua manusia berada dalam keadaan yang rugi.",
+              "Tetapi, ada orang yang TIDAK rugi, iaitu:",
+              "Orang yang beriman.",
+              "Orang yang melakukan amal soleh.",
+              "Orang yang saling berpesan dengan kebenaran dan kesabaran."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "hafazan-3-3",
+            "componentNum": "3.3",
+            "title": "Pengajaran dan Amalan Surah Al-'Asr",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Tahukah anda? Islam mendidik kita supaya sentiasa menepati masa, menghargai waktu, dan hidup berdisiplin.",
+              "Jom Amalkan! Amalkan membaca Surah Al-'Asr bersama rakan-rakan setiap kali sebelum bersurai daripada sesuatu majlis atau kelas.",
+              "Sentiasalah mengajak rakan kita melakukan kebaikan dan bersabar menghadapi kesusahan."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 4,
+        "title": "Surah At-Takathur",
+        "components": [
+          {
+            "id": "hafazan-4-1",
+            "componentNum": "4.1",
+            "title": "Membaca dan Menghafaz Surah At-Takathur",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Surah At-Takathur mempunyai 8 ayat dan diturunkan di kota Mekah.",
+              "At-Takathur bermaksud \"Bermegah-megah\" atau suka menunjuk-nunjuk harta benda.",
+              "Jom dengar bacaan murattal, ikut dengan teliti, dan hafal ayat demi ayat sehingga lancar!"
+            ],
+            "vocab": [],
+            "surahText": [
+              "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+              "أَلْهَاكُمُ التَّكَاثُرُ",
+              "حَتَّى زُرْتُمُ الْمَقَابِرَ",
+              "كَلَّا سَوْفَ تَعْلَمُونَ",
+              "ثُمَّ كَلَّا سَوْفَ تَعْلَمُونَ",
+              "كَلَّا لَوْ تَعْلَمُونَ عِلْمَ الْيَقِينِ",
+              "لَتَرَوُنَّ الْجَحِيمَ",
+              "ثُمَّ لَتَرَوُنَّهَا عَيْنَ الْيَقِينِ",
+              "ثُمَّ لَتُسْئَلُنَّ يَوْمَئِذٍ عَنِ النَّعِيمِ"
+            ],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          },
+          {
+            "id": "hafazan-4-2",
+            "componentNum": "4.2",
+            "title": "Terjemahan dan Maksud Surah At-Takathur",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Manusia sering lalai kerana sibuk berlumba-lumba mengejar harta, pangkat, dan anak pinak sehingga mereka masuk ke dalam kubur.",
+              "Allah mengingatkan bahawa segala kemewahan dunia ini tidak akan dibawa mati.",
+              "Di akhirat nanti, manusia pasti akan ditanya oleh Allah tentang setiap nikmat yang telah mereka gunakan di dunia."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "matching",
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "hafazan-4-3",
+            "componentNum": "4.3",
+            "title": "Pengajaran dan Amalan Surah At-Takathur",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Tahukah anda? Dunia ini hanyalah tempat sementara untuk kita mengumpul pahala (bekalan) bagi kehidupan di akhirat yang kekal selamanya.",
+              "Jom Amalkan! Sentiasa suka bersedekah (berinfaq) di jalan Allah, tolong-menolong sesama kawan, dan jauhi sifat tamak.",
+              "Jangan suka menunjuk-nunjuk mainan atau barang baru kita kepada kawan-kawan sehingga mereka berasa sedih ya!"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 5,
+        "title": "Surah Al-Qari'ah",
+        "components": [
+          {
+            "id": "hafazan-5-1",
+            "componentNum": "5.1",
+            "title": "Membaca dan Menghafaz Surah Al-Qari'ah",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Surah Al-Qari'ah mengandungi 11 ayat dan menceritakan keadaan hari Kiamat.",
+              "Al-Qari'ah bermaksud \"Hari Kiamat\" atau hari yang menggemparkan.",
+              "Baca surah ini dengan tenang (tadwir/tarteel) and hafal dengan tajwid yang betul."
+            ],
+            "vocab": [],
+            "surahText": [
+              "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+              "الْقَارِعَةُ",
+              "مَا الْقَارِعَةُ",
+              "وَمَا أَدْرَاكَ مَا الْقَارِعَةُ",
+              "يَوْمَ يَكُونُ النَّاسُ كَالْفَرَاشِ الْمَبْثُوثِ",
+              "وَتَكُونُ الْجِبَالُ كَالْعِهْنِ الْمَنفُوشِ",
+              "فَأَمَّا مَن ثَقُلَتْ مَوَازِينُهُ",
+              "فَهُوَ فِي عِيشَةٍ رَّاضِيَةٍ",
+              "وَأَمَّا مَنْ خَفَّتْ مَوَازِينُهُ",
+              "فَأُمُّهُ هَاوِيَةٌ",
+              "وَمَا أَدْرَاكَ مَا هِيَهْ",
+              "نَارٌ حَامِيَةٌ"
+            ],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          },
+          {
+            "id": "hafazan-5-2",
+            "componentNum": "5.2",
+            "title": "Terjemahan dan Maksud Surah Al-Qari'ah",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Pada hari Kiamat, manusia menjadi sangat keliru dan bertaburan seperti kelekatu (kupu-kupu malam) yang berterbangan.",
+              "Gunung-ganang pula hancur dan berterbangan seperti bulu yang ditiup angin.",
+              "Orang yang berat timbangan amalan baiknya akan hidup senang di syurga, manakala orang yang ringan timbangan baiknya akan dihumban ke neraka Hawiyah (api yang sangat panas)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "hafazan-5-3",
+            "componentNum": "5.3",
+            "title": "Pengajaran dan Amalan Surah Al-Qari'ah",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Tahukah anda? Setiap kebaikan yang kita buat di dunia ini, sekecil mana pun, akan ditimbang untuk membantu kita masuk syurga.",
+              "Jom Amalkan! Sentiasa buat baik, dengar cakap ibu bapa dan guru, serta tinggalkan segala larangan Allah.",
+              "Selalulah membaca al-Quran dengan baik agar ia menjadi penolong kita di akhirat kelak."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 6,
+        "title": "Surah Al-'Adiyat",
+        "components": [
+          {
+            "id": "hafazan-6-1",
+            "componentNum": "6.1",
+            "title": "Membaca dan Menghafaz Surah Al-'Adiyat",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Surah Al-'Adiyat mengandungi 11 ayat dan diturunkan di Mekah.",
+              "Al-'Adiyat bermaksud \"Kuda Perang\" yang berlari kencang.",
+              "Hafal surah ini dengan memberi perhatian kepada sebutan huruf yang betul terutamanya bunyi *\" ض \"* (dhad) pada ayat pertama."
+            ],
+            "vocab": [],
+            "surahText": [
+              "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+              "وَالْعَادِيَاتِ ضَبْحًا",
+              "فَالْمُورِيَاتِ قَدْحًا",
+              "فَالْمُغِيرَاتِ صُبْحًا",
+              "فَأَثَرْنَ بِهِ نَفْعًا",
+              "فَوَسَطْنَ بِهِ جَمْعًا",
+              "إِنَّ الْإِنسَانَ لِرَبِّهِ لَكَنُودٌ",
+              "وَإِنَّهُ عَلَى ذَلِكَ لَشَهِيدٌ",
+              "وَإِنَّهُ لِحُبِّ الْخَيْرِ لَشَدِيدٌ",
+              "أَفَلَا يَعْلَمُ إِذَا بُعْثِرَ مَا فِي الْقُبُورِ",
+              "وَحُصِّلَ مَا فِي الصُّدُورِ",
+              "إِنَّ رَبَّهُم بِهِمْ يَوْمَئِذٍ لَّخَبِيرٌ"
+            ],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          },
+          {
+            "id": "hafazan-6-2",
+            "componentNum": "6.2",
+            "title": "Terjemahan dan Maksud Surah Al-'Adiyat",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Surah ini menggambarkan kekuatan kuda perang yang berlari kencang tercungap-cungap sehingga memercikkan api dari tapak kakinya untuk menyerang musuh di waktu subuh.",
+              "Allah menegaskan bahawa manusia sebenarnya sangat tidak bersyukur atas nikmat Tuhan mereka.",
+              "Manusia juga sering menjadi sangat tamak dan bakhil kerana terlalu cintakan harta dunia."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "hafazan-6-3",
+            "componentNum": "6.3",
+            "title": "Pengajaran dan Amalan Surah Al-'Adiyat",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Tahukah anda? Sentiasa ingat akan kematian dan hari kebangkitan di kubur merupakan sifat mulia (mahmudah) yang mendekatkan diri kita kepada Allah.",
+              "Jom Amalkan! Baca Surah Al-'Adiyat dan fahami maksudnya supaya kita sentiasa bersemangat untuk mempertahankan kesucian agama Islam.",
+              "Sentiasalah bersyukur dengan mengucapkan *\"Alhamdulillah\"* atas segala pemberian yang kita dapat setiap hari."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 7,
+        "title": "Surah Al-Zalzalah",
+        "components": [
+          {
+            "id": "hafazan-7-1",
+            "componentNum": "7.1",
+            "title": "Membaca dan Menghafaz Surah Al-Zalzalah",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Surah Al-Zalzalah mengandungi 8 ayat dan diturunkan di kota Madinah.",
+              "Al-Zalzalah bermaksud \"Goncangan\" atau gempa bumi yang dahsyat.",
+              "Jom dengar sebutan guru, baca berulang kali bersama rakan sekumpulan, dan hafal sehingga lancar!"
+            ],
+            "vocab": [],
+            "surahText": [
+              "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+              "إِذَا زُلْزِلَتِ الْأَرْضُ زِلْزَالَهَا",
+              "وَأَخْرَجَتِ الْأَرْضُ أَثْقَالَهَا",
+              "وَقَالَ الْإِنسَانُ مَا لَهَا",
+              "يَوْمَئِذٍ تُحَدِّثُ أَخْبَارَهَا",
+              "بِأَنَّ رَبَّكَ أَوْحَى لَهَا",
+              "يَوْمَئِذٍ يَصْدُرُ Nَّاسُ أَشْتَاتًا لِّيرَوْا أَعْمَالَهُمْ",
+              "فَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ خَيْرًا يَرَهُ",
+              "وَمَن يَعْمَلْ مِثْقَالَ ذَرَّةٍ شَرًّا يَرَهُ"
+            ],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          },
+          {
+            "id": "hafazan-7-2",
+            "componentNum": "7.2",
+            "title": "Terjemahan dan Maksud Surah Al-Zalzalah",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Apabila bumi digoncangkan dengan goncangan yang sangat kuat, bumi akan mengeluarkan segala isi di dalamnya.",
+              "Pada hari itu, manusia akan keluar bertebaran dari kubur untuk melihat balasan bagi amalan mereka.",
+              "Sesiapa yang melakukan kebaikan sebesar zarah (sangat kecil), dia akan melihat balasannya. Sesiapa melakukan kejahatan sebesar zarah, dia juga akan melihat balasannya!"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "hafazan-7-3",
+            "componentNum": "7.3",
+            "title": "Pengajaran dan Amalan Surah Al-Zalzalah",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Tahukah anda? Allah Maha Adil. Tidak ada satu pun amalan baik atau buruk kita yang akan terlepas daripada pengiraan Allah.",
+              "Jom Amalkan! Segeralah buat baik walaupun perkara itu kecil, seperti tolong kutip sampah atau tersenyum kepada kawan.",
+              "Jauhkan diri daripada membuat jahat walaupun kecil (seperti mengejek rakan atau membazir air)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 8,
+        "title": "Surah Al-Bayyinah",
+        "components": [
+          {
+            "id": "hafazan-8-1",
+            "componentNum": "8.1",
+            "title": "Membaca dan Menghafaz Surah Al-Bayyinah",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "Surah Al-Bayyinah mempunyai 8 ayat yang agak panjang dan diturunkan di Madinah.",
+              "Al-Bayyinah bermaksud \"Bukti yang Nyata\" (iaitu Nabi Muhammad ﷺ dan kitab suci Al-Quran).",
+              "Bahagikan ayat-ayat panjang ini kepada potongan kecil agar anda lebih mudah menghafaznya dengan betul dan lancar!"
+            ],
+            "vocab": [],
+            "surahText": [
+              "بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ",
+              "لَمْ يَكُنِ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ مُنفَكِّينَ حَتَّى تَأْتِيَهُمُ الْبَيِّنَةُ",
+              "رَسُولٌ مِّنَ اللَّهِ يَتْلُوا صُحُفًا مُّطَهَّرَةً",
+              "فِيهَا كُتُبٌ قَيِّمَةٌ",
+              "وَمَا تَفَرَّقَ الَّذِينَ أُوتُوا الْكِتَابَ إِلَّا مِن بَعْدِ مَا جَاءَتْهُمُ الْبَيِّنَةُ",
+              "وَمَا أُمِرُوا إِلَّا لِيَعْبُدُوا اللَّهَ مُخْلِصِينَ لَهُ الدِّينَ حُنَفَاءَ وَيُقِيمُوا الصَّلَاةَ وَيُؤْتُوا الزَّكَاةَ وَذَلِكَ دِينُ الْقَيِّمَةِ",
+              "إِنَّ الَّذِينَ كَفَرُوا مِنْ أَهْلِ الْكِتَابِ وَالْمُشْرِكِينَ فِي نَارِ جَهَنَّمَ خَالِدِينَ فِيهَا أُولَئِكَ هُمْ شَرُّ الْبَرِيَّةِ",
+              "إِنَّ الَّذِينَ آمَنُوا وَعَمِلُوا الصَّالِحَاتِ أُولَئِكَ هُمْ خَيْرُ الْبَرِيَّةِ",
+              "جَزَاؤُهُمْ عِندَ رَبِّهِمْ جَنَّاتُ عَدْنٍ تَجْرِي مِن تَحْتِهَا الْأَنْهَارُ خَالِدِينَ فِيهَا أَبَدًا رَّضِيَ اللَّهُ عَنْهُمْ وَرَضُوا عَنْهُ ذَلِكَ لِمَنْ خَشِيَ رَبَّهُ"
+            ],
+            "questionTypes": [
+              "multiple-choice",
+              "ordering"
+            ]
+          },
+          {
+            "id": "hafazan-8-2",
+            "componentNum": "8.2",
+            "title": "Terjemahan dan Maksud Surah Al-Bayyinah",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Orang kafir (ahli kitab dan musyrikin) tidak akan percaya sehinggalah datang bukti yang nyata kepada mereka.",
+              "Orang kafir yang degil akan mendapat balasan buruk di dalam neraka Jahanam selama-lamanya. Mereka adalah sejahat-jahat makhluk.",
+              "Orang yang beriman dan beramal soleh pula adalah sebaik-baik makhluk (Khairul Bariyyah) dan akan mendapat balasan syurga 'Adn."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "matching",
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "hafazan-8-3",
+            "componentNum": "8.3",
+            "title": "Pengajaran dan Amalan Surah Al-Bayyinah",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Tahukah anda? Allah hanya menerima amalan hamba-Nya yang dilakukan dengan penuh ikhlas semata-mata kerana Allah.",
+              "Jom Amalkan! Belajar untuk ikhlas dalam setiap perkara (seperti menolong ibu bapa tanpa mengharapkan upah duit).",
+              "Sentiasa jaga solat lima waktu, belajar bersedekah/membayar zakat, dan jaga hubungan baik sesama manusia."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "jawi",
+    "name": "Jawi",
+    "lessons": [
+      {
+        "lessonNum": 1,
+        "title": "Suku Kata Terbuka",
+        "components": [
+          {
+            "id": "jawi-1-1",
+            "componentNum": "1.1",
+            "title": "Kenali Suku Kata Terbuka",
+            "contentType": "Tatabahasa",
+            "flashcards": [
+              "Suku kata terbuka ialah suku kata yang diakhiri dengan huruf vokal Jawi iaitu Alif (ا), Wau (و), atau Ya (ي).",
+              "Mari kenal bunyi vokal Jawi:",
+              "Huruf Alif (ا) bunyinya 'a' (contoh: ب + ا = با / ba).",
+              "Huruf Wau (و) bunyinya 'u' atau 'o' (contoh: ب + و = بو / bu atau bo).",
+              "Huruf Ya (ي) bunyinya 'i' atau 'e' (contoh: ب + ي = بي / bi atau be).",
+              "Suku kata ini tidak ditutup oleh mana-mana huruf konsonan di belakangnya!"
+            ],
+            "vocab": [
+              {
+                "arabic": "با",
+                "transliteration": "ba",
+                "malay": ""
+              },
+              {
+                "arabic": "بي",
+                "transliteration": "bi",
+                "malay": ""
+              },
+              {
+                "arabic": "بو",
+                "transliteration": "bu/bo",
+                "malay": ""
+              },
+              {
+                "arabic": "تا",
+                "transliteration": "ta",
+                "malay": ""
+              },
+              {
+                "arabic": "تي",
+                "transliteration": "ti",
+                "malay": ""
+              },
+              {
+                "arabic": "تو",
+                "transliteration": "tu/to",
+                "malay": ""
+              },
+              {
+                "arabic": "جا",
+                "transliteration": "ja",
+                "malay": ""
+              },
+              {
+                "arabic": "جي",
+                "transliteration": "ji",
+                "malay": ""
+              },
+              {
+                "arabic": "جو",
+                "transliteration": "ju/jo",
+                "malay": ""
+              },
+              {
+                "arabic": "دا",
+                "transliteration": "da",
+                "malay": ""
+              },
+              {
+                "arabic": "دي",
+                "transliteration": "di",
+                "malay": ""
+              },
+              {
+                "arabic": "دو",
+                "transliteration": "du/do",
+                "malay": ""
+              },
+              {
+                "arabic": "را",
+                "transliteration": "ra",
+                "malay": ""
+              },
+              {
+                "arabic": "ري",
+                "transliteration": "ri",
+                "malay": ""
+              },
+              {
+                "arabic": "رو",
+                "transliteration": "ru/ro",
+                "malay": ""
+              },
+              {
+                "arabic": "ڤا",
+                "transliteration": "pa",
+                "malay": ""
+              },
+              {
+                "arabic": "ڤي",
+                "transliteration": "pi",
+                "malay": ""
+              },
+              {
+                "arabic": "ڤو",
+                "transliteration": "pu/po",
+                "malay": ""
+              },
+              {
+                "arabic": "ما",
+                "transliteration": "ma",
+                "malay": ""
+              },
+              {
+                "arabic": "مي",
+                "transliteration": "mi",
+                "malay": ""
+              },
+              {
+                "arabic": "مو",
+                "transliteration": "mu/mo",
+                "malay": ""
+              }
+            ],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "jawi-1-2",
+            "componentNum": "1.2",
+            "title": "Membaca dan Mengeja Perkataan Suku Kata Terbuka + Suku Kata Terbuka",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Apabila dua suku kata terbuka digabungkan, ia akan membentuk satu perkataan yang lengkap dan mudah dibaca!",
+              "Ingat kawan-kawan, sesetengah huruf boleh bersambung (seperti ب, ج, ت) dan sesetengah huruf sombong tidak mahu bersambung selepasnya (seperti ا, و, د, ر)!",
+              "Koleksi Perkataan Lengkap (Suku Kata Terbuka + Terbuka):",
+              "بوكو (buku) = بو + كو",
+              "جاري (jari) = جا + ري",
+              "بولا (bola) = بو + لا",
+              "چيلي (cili) = چي + لي",
+              "دادو (dadu) = دا + دو",
+              "ݢولي (guli) = ݢو + لي",
+              "جالا (jala) = جا + لا",
+              "كايو (kayu) = كا + يو",
+              "كوڤي (kopi) = كو + ڤي",
+              "راݢ (raga) = را + ݢ",
+              "ساتي (sate) = سا + تي",
+              "توݢو (tugu) = تو + ݢو",
+              "چيري (ceri) = چي + ري",
+              "فيري (feri) = في + ري",
+              "توڤي (topi) = تو + ڤي",
+              "لوري (lori) = لو + ري",
+              "سوسو (susu) = سو + سو",
+              "ڤاسو (pasu) = ڤا + سو",
+              "ڤيڤي (pipi) = ڤي + ڤي",
+              "تيتي (titi) = تي + تي",
+              "كوكو (kuku) = كو + كو"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "ordering",
+              "fill-in-the-blanks"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 2,
+        "title": "Suku Kata Tertutup",
+        "components": [
+          {
+            "id": "jawi-2-1",
+            "componentNum": "2.1",
+            "title": "Suku Kata Tertutup (Hukum Vokal 'A' - Alif Dibuang)",
+            "contentType": "Tatabahasa",
+            "flashcards": [
+              "Suku kata tertutup ialah suku kata yang diakhiri oleh huruf konsonan (bukan huruf ا, و, ي).",
+              "Peraturan Penting (Hukum Alif): Jika ada bunyi vokal 'a' di tengah-tengah suku kata tertutup (Konsonan + A + Konsonan), huruf Alif (ا) hendaklah dibuang dan tidak ditulis!",
+              "Koleksi Perkataan Lengkap (Hukum Vokal 'A'):",
+              "جم (jam) -> [ج + ا + م = جم] (*Alif dibuang*)",
+              "بس (bas) -> [ب + ا + س = بس] (*Alif dibuang*)",
+              "ݢم (gam) -> [ݢ + ا + م = ݢم] (*Alif dibuang*)",
+              "چت (cat) -> [چ + ا + ت = چت] (*Alif dibuang*)",
+              "بݢ (bag/beg) -> [ب + ا + ݢ = بݢ] (*Alif dibuang*)",
+              "وان (van) -> [و + ا + ن = وان] (*Alif dibuang*)",
+              "دم (dam) -> [د + ا + م = دم] (*Alif dibuang*)",
+              "كد (kad) -> [ك + ا + د = كد] (*Alif dibuang*)",
+              "راق (rak) -> [ر + ا + ق = راق] (*Alif dibuang*)",
+              "ڤق (pak) -> [ڤ + ا + ك = ڤق] (*Alif dibuang*)",
+              "تس (tas) -> [ت + ا + س = تس] (*Alif dibuang*)"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "jawi-2-2",
+            "componentNum": "2.2",
+            "title": "Suku Kata Tertutup (Vokal 'I', 'O', 'U', 'E' Taling)",
+            "contentType": "Tatabahasa",
+            "flashcards": [
+              "Untuk suku kata tertutup selain vokal 'a', kita mesti mengekalkan huruf vokal Jawi (Wau atau Ya)!",
+              "Mari kita lihat senarai perkataan mengikut bunyi vokal:",
+              "Koleksi Perkataan Lengkap (Vokal I, O, U, E Taling):",
+              "Vokal 'i' / 'e' taling (Guna Ya [ي]):",
+              "تين (tin) = ت + ي + ن",
+              "ڤين (pin) = ڤ + ي + ن",
+              "بيل (bil) = ب + ي + ل",
+              "سين (sen) = س + ي + ن",
+              "جيم (jem) = ج + ي + م",
+              "كيك (kek) = ك + ي + ك",
+              "بيݢ (beg) = ب + ي + ݢ",
+              "Vokal 'u' / 'o' (Guna Wau [و]):",
+              "بوت (but) = ب + و + ت",
+              "بوت (bot) = ب + و + t",
+              "سوڤ (sup) = س + و + ڤ",
+              "بوم (bom) = ب + و + م",
+              "ݢول (gol) = ݢ + و + ل",
+              "سوس (sos) = س + و + س",
+              "روس (ros) = ر + و + س",
+              "توق (tok) = ت + و + ق"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "fill-in-the-blanks",
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 3,
+        "title": "Kombinasi Suku Kata",
+        "components": [
+          {
+            "id": "jawi-3-1",
+            "componentNum": "3.1",
+            "title": "Terbuka + Tertutup",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Jom kita gabungkan suku kata Terbuka di depan dan suku kata Tertutup di belakang!",
+              "Koleksi Perkataan Lengkap (Terbuka + Tertutup):",
+              "باتڠ (batang) = با (Terbuka) + تڠ (Tertutup)",
+              "بوتول (botol) = بو (Terbuka) + تول (Tertutup)",
+              "جالور (jalur) = جا (Terbuka) + لور (Tertutup)",
+              "بولن (bulan) = بو (Terbuka) + لن (Tertutup)",
+              "جاروم (jarum) = جا (Terbuka) + روم (Tertutup)",
+              "چاون (cawan) = چا (Terbuka) + ون (Tertutup)",
+              "ڤاڤن (papan) = ڤا (Terbuka) + ڤن (Tertutup)",
+              "تيدور (tidur) = تي (Terbuka) + دور (Tertutup)",
+              "كيڤس (kipas) = كي (Terbuka) + ڤس (Tertutup)",
+              "هوتن (hutan) = هو (Terbuka) + تن (Tertutup)",
+              "ڤوكوق (pokok) = ڤو (Terbuka) + كوق (Tertutup)",
+              "كاتيل (katil) = كا (Terbuka) + تيل (Tertutup)",
+              "جاݢوڠ (jagung) = جا (Terbuka) + ݢوڠ (Tertutup)",
+              "بوروڠ (burung) = بو (Terbuka) + روڠ (Tertutup)",
+              "لوبق (lobak) = لو (Terbuka) + بق (Tertutup)",
+              "سموت (semut) = سم (Tertutup - e-pepet) -> سـموت (se + mut)",
+              "كاسوت (kasut) = كا (Terbuka) + سوت (Tertutup)",
+              "تيمون (timun) = تي (Terbuka) + مون (Tertutup)"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "ordering",
+              "matching"
+            ]
+          },
+          {
+            "id": "jawi-3-2",
+            "componentNum": "3.2",
+            "title": "Tertutup + Terbuka",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Kali ini terbalik pula! Suku kata Tertutup berada di depan, manakala suku kata Terbuka di belakang.",
+              "Koleksi Perkataan Lengkap (Tertutup + Terbuka):",
+              "مينتا (minta) = مين (Tertutup) + تا (Terbuka)",
+              "قندا (kanda) = قن (Tertutup) + دا (Terbuka)",
+              "بومبا (bomba) = بوم (Tertutup) + با (Terbuka)",
+              "كونچي (kunci) = كون (Tertutup) + چي (Terbuka)",
+              "لمڤو (lampu) = لم (Tertutup) + ڤو (Terbuka)",
+              "ڤينتو (pintu) = ڤين (Tertutup) + تو (Terbuka)",
+              "تيمبا (timba) = تيم (Tertutup) + با (Terbuka)",
+              "چينتا (cinta) = چين (Tertutup) + تا (Terbuka)",
+              "دندا (denda) = دن (Tertutup) + دا (Terbuka)",
+              "سندا (senda) = سن (Tertutup) + دا (Terbuka)",
+              "رنتاي (rantai) = رن (Tertutup) + تاي (Terbuka)",
+              "لمبو (lembu) = لم (Tertutup) + بو (Terbuka)",
+              "بالدي (baldi) = بال (Tertutup) + دي (Terbuka)",
+              "ݢارڤو (garpu) = ݢار (Tertutup) + ڤو (Terbuka)",
+              "ميندا (minda) = مين (Tertutup) + دا (Terbuka)",
+              "سونتي (sunti) = سون (Tertutup) + تي (Terbuka)",
+              "تيمڤي (tempe) = تيم (Tertutup) + ڤي (Terbuka)",
+              "تومڤو (tumpu) = توم (Tertutup) + ڤو (Terbuka)"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          },
+          {
+            "id": "jawi-3-3",
+            "componentNum": "3.3",
+            "title": "Tertutup + Tertutup",
+            "contentType": "Amalan",
+            "flashcards": [
+              "Bagaimana pula jika kedua-dua suku kata itu ditutup oleh huruf konsonan? Mari kita gabungkan!",
+              "Koleksi Perkataan Lengkap (Tertutup + Tertutup):",
+              "بينتڠ (bintang) = بين (Tertutup) + تڠ (Tertutup)",
+              "سمڤن (sampan) = سم (Tertutup) + ڤن (Tertutup)",
+              "دومڤيت (dompet) = دوم (Tertutup) + ڤيت (Tertutup)",
+              "بونتيڠ (bunting) = بون (Tertutup) + تيڠ (Tertutup)",
+              "چينچين (cincin) = چين (Tertutup) + چين (Tertutup)",
+              "لندس (landas) = لن (Tertutup) + دس (Tertutup)",
+              "رنجڠ (ranjang) = رن (Tertutup) + جڠ (Tertutup)",
+              "رنتيڠ (ranting) = رن (Tertutup) + تيڠ (Tertutup)",
+              "كنتڠ (kentang) = كن (Tertutup) + تڠ (Tertutup)",
+              "رامبوت (rambut) = رام (Tertutup) + بوت (Tertutup)",
+              "تمڤن (tampan) = تم (Tertutup) + ڤن (Tertutup)",
+              "ڤينسن (pinsan) = ڤين (Tertutup) + سن (Tertutup)",
+              "سمبوڠ (sambung) = سم (Tertutup) + بوڠ (Tertutup)",
+              "تندوق (tanduk) = تن (Tertutup) + دوق (Tertutup)",
+              "مڠكوق (mangkuk) = مڠ (Tertutup) + كوق (Tertutup)"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "matching",
+              "ordering"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 4,
+        "title": "Perkataan Tiga Suku Kata atau Lebih",
+        "components": [
+          {
+            "id": "jawi-4-1",
+            "componentNum": "4.1",
+            "title": "Cara Mengeja Perkataan Tiga Suku Kata",
+            "contentType": "Tatabahasa",
+            "flashcards": [
+              "Perkataan yang panjang mempunyai tiga suku kata atau lebih.",
+              "Formula Penting Jawi: Jika suku kata pertama bermula dengan suku kata terbuka vokal 'a' (seperti ka, ta, ba, da, pa), huruf Alif biasanya tidak ditulis!",
+              "Koleksi Perkataan Lengkap (Tiga Suku Kata atau Lebih):",
+              "كلاڤ (kelapa) = ke-la-pa -> Suku kata pertama 'ke' (e-pepet), kedua 'la' (terbuka vokal a - tiada alif), ketiga 'pa' (terbuka).",
+              "بهارو (baharu) = ba-ha-ru -> Alif pada 'ba' dibuang.",
+              "كريتا (kereta) = ke-re-ta",
+              "سڤيدا (sepeda) = se-pe-da",
+              "ربان (rebana) = re-ba-na",
+              "ڤلاني (pelangi) = pe-la-ngi -> ڤلاڠي",
+              "كراني (kerani) = ke-ra-ni -> كراني",
+              "هريماو (harimau) = ha-ri-mau -> هريماو",
+              "چمرلڠ (cemerlang) = ce-mer-lang -> چمرلڠ",
+              "مهاراج (maharaja) = ma-ha-ra-ja -> مهاراج",
+              "سكوله (sekolah) = se-ko-lah -> سكوله",
+              "ڤوتيري (puteri) = pu-te-ri -> ڤوتيري",
+              "ڤنداقي (pendaki) = pen-da-ki -> ڤنداقي (menggunakan qaf 'ق')",
+              "تيلفون (telefon) = te-le-fon -> تيلفون",
+              "مشاركت (masyarakat) = ma-sya-ra-kat -> مشاركت",
+              "اونيورسيتي (universiti) = u-ni-ver-si-ti -> اونيورسيتي",
+              "خليفه (khalifah) = kha-li-fah -> خليفه",
+              "ڤلاجر (pelajar) = pe-la-jar -> ڤلاجر",
+              "جندلا (jendela) = jen-de-la -> جندلا"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "ordering",
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 5,
+        "title": "Kata Pinjaman",
+        "components": [
+          {
+            "id": "jawi-5-1",
+            "componentNum": "5.1",
+            "title": "Kata Pinjaman Bahasa Arab",
+            "contentType": "Fakta",
+            "flashcards": [
+              "Kata pinjaman daripada Bahasa Arab dikekalkan ejaannya mengikut ejaan asal dalam tulisan Al-Quran.",
+              "Kita tidak boleh mengubah, menambah, atau membuang huruf daripada ejaan asal ini!",
+              "Koleksi Perkataan Lengkap (Kata Pinjaman Bahasa Arab):",
+              "صلاة (solat)",
+              "وضوء (wuduk)",
+              "رحمة (rahmat)",
+              "مسجد (masjid)",
+              "دعاء (doa)",
+              "ايمان (iman)",
+              "اسلام (Islam)",
+              "قبلة (kiblat)",
+              "قرءان (Quran)",
+              "فرض (fardu)",
+              "زكاة (zakat)",
+              "صبر (sabar)",
+              "اخلاص (ikhlas)",
+              "شكور (syukur)",
+              "بركة (berkat)",
+              "ادب (adab)",
+              "توبة (taubat)",
+              "حج (haji)",
+              "عمرة (umrah)",
+              "كعبة (kaabah)"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          },
+          {
+            "id": "jawi-5-2",
+            "componentNum": "5.2",
+            "title": "Kata Pinjaman Bahasa Inggeris",
+            "contentType": "Tatabahasa",
+            "flashcards": [
+              "Kata pinjaman daripada Bahasa Inggeris dieja mengikut padanan huruf suku kata (sebutan) Rumi ke Jawi secara terus.",
+              "Koleksi Perkataan Lengkap (Kata Pinjaman Bahasa Inggeris):",
+              "بياستاري (bestari)",
+              "ساءينس (sains) - *menggunakan huruf hamzah di atas alif (اء)*",
+              "تيكنولوݢي (teknologi)",
+              "كوبالت (kobalt)",
+              "تيكسي (teksi)",
+              "راديو (radio)",
+              "تيليؤيشن (televisyen)",
+              "كلينيك (klinik)",
+              "كومڤوتر (komputer)",
+              "ڤلاستيك (plastik)",
+              "هوسڤيتل (hospital)",
+              "ستراوبري (strawberi)",
+              "دوكومين (dokumen)",
+              "كاميرا (kamera)",
+              "فايل (fail)",
+              "اينترنت (internet)",
+              "سوسيال (sosial)"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "fill-in-the-blanks",
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 6,
+        "title": "Tanda Bacaan Jawi",
+        "components": [
+          {
+            "id": "jawi-6-1",
+            "componentNum": "6.1",
+            "title": "Tanda Bacaan Asas (Noktah & Koma)",
+            "contentType": "Tatabahasa",
+            "flashcards": [
+              "Tanda baca dalam tulisan Jawi hampir sama dengan Rumi, tetapi arahnya mengikut tulisan Jawi (dari kanan ke kiri)!",
+              "Tanda Noktah ( . ): Digunakan di akhir ayat lengkap untuk berhenti.",
+              "Contoh: ايبو ممبلي بوكو. (Ibu membeli buku.)",
+              "Tanda Koma ( ، ): Digunakan untuk memisahkan senarai barang atau berhenti seketika. Arah ekor koma Jawi menghala ke atas!",
+              "Contoh: ايبو ممبلي بوكو، ڤينسيل دان ڤمباريس. (Ibu membeli buku, pensil dan pembaris.)"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          },
+          {
+            "id": "jawi-6-2",
+            "componentNum": "6.2",
+            "title": "Tanda Soal & Tanda Seru",
+            "contentType": "Tatabahasa",
+            "flashcards": [
+              "Tanda Soal ( ؟ ): Digunakan pada akhir ayat tanya untuk bertanya sesuatu. Kedudukan lengkuknya menghala ke kanan (menghadap tulisan Jawi)!",
+              "Contoh: سياڤاكه نام اواك؟ (Siapakah nama awak?)",
+              "Tanda Seru ( ! ): Digunakan untuk menyatakan perasaan gembira, marah, terkejut, atau hairan. Kedudukannya tegak sama seperti Rumi.",
+              "Contoh: امبوي! چنتيقڽ باجو كامو. (Amboi! Cantiknya baju kamu.)"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "matching"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "tauhid",
+    "name": "Tauhid",
+    "lessons": [
+      {
+        "lessonNum": 1,
+        "title": "Beriman Kepada Malaikat",
+        "components": [
+          {
+            "id": "tauhid-1-1",
+            "componentNum": "1.1",
+            "title": "Pengertian Malaikat & Hukum Beriman",
+            "contentType": "Fakta",
+            "flashcards": [
+              "🌟 Pengertian: Malaikat ialah makhluk ghaib yang dicipta oleh Allah SWT daripada nur (cahaya).",
+              "🛑 Sifat Utama: Sentiasa patuh kepada arahan Allah, tidak berdosa, tidak makan/minum, tidak tidur, dan tidak mempunyai jantina (bukan lelaki/perempuan).",
+              "⚖️ Hukum Beriman: Hukumnya adalah Wajib. Sesiapa yang tidak mempercayai malaikat boleh merosakkan imannya kerana ini adalah Rukun Iman yang ke-2."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          },
+          {
+            "id": "tauhid-1-2",
+            "componentNum": "1.2",
+            "title": "10 Malaikat Yang Wajib Diketahui & Tugasnya",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "👥 Ada 10 malaikat utama yang wajib dihafal nama dan tugasnya:",
+              "📖 Jibril: Menyampaikan wahyu kepada para nabi dan rasul.",
+              "🌧️ Mikail: Menurunkan hujan dan menguruskan rezeki makhluk.",
+              "🎺 Israfil: Meniup sangkakala apabila diarahkan Allah (tanda kiamat).",
+              "💀 Izrail: Mencabut nyawa setiap makhluk yang bernyawa.",
+              "🪦 Munkar: Menyoal orang mati di dalam kubur.",
+              "🪦 Nakir: Menyoal orang mati di dalam kubur bersama Malaikat Munkar.",
+              "✍️ Raqib: Mencatat amalan baik manusia.",
+              "✍️ Atid: Mencatat amalan buruk manusia.",
+              "🏡 Ridzuan: Menjaga syurga dan menyambut orang beriman.",
+              "🔥 Malik: Menjaga neraka dan menyeksa orang yang ingkar."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "matching",
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "tauhid-1-3",
+            "componentNum": "1.3",
+            "title": "Perbezaan Sifat Malaikat & Manusia",
+            "contentType": "Fakta",
+            "flashcards": [
+              "⚖️ Mari bandingkan sifat Malaikat dan Manusia:",
+              "Malaikat:",
+              "Dicipta daripada nur (cahaya).",
+              "Tiada nafsu (tidak makan, minum, tidur atau kahwin).",
+              "Sentiasa taat dan tidak pernah melakukan dosa.",
+              "Makhluk ghaib (tidak boleh dilihat dengan mata kasar).",
+              "Manusia:",
+              "Dicipta daripada tanah.",
+              "Ada nafsu (perlu makan, minum, tidur dan kahwin).",
+              "Ada yang taat dan ada yang ingkar (melakukan dosa).",
+              "Makhluk nyata (boleh dilihat fizikalnya)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "matching",
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "tauhid-1-4",
+            "componentNum": "1.4",
+            "title": "Kesan Beriman Kepada Malaikat",
+            "contentType": "Amalan",
+            "flashcards": [
+              "📝 Rasa Diperhatikan: Kita sentiasa berhati-hati kerana tahu malaikat Raqib & Atid mencatat segala perbuatan kita sepanjang masa.",
+              "💖 Suka Buat Baik: Bersemangat melakukan kebaikan (seperti bersedekah, menolong ibu bapa, solat) agar dicatat banyak pahala.",
+              "🛡️ Menjauhi Maksiat: Takut melakukan kejahatan (seperti berbohong atau mencuri) kerana bimbang catatan buruk ditulis."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 2,
+        "title": "Beriman Kepada Kitab",
+        "components": [
+          {
+            "id": "tauhid-2-1",
+            "componentNum": "2.1",
+            "title": "Pengertian Kitab & Hukum Beriman",
+            "contentType": "Fakta",
+            "flashcards": [
+              "📜 Pengertian Kitab: Kitab ialah wahyu Allah yang diturunkan kepada para nabi dan rasul yang telah dibukukan untuk panduan hidup umat manusia.",
+              "📄 Pengertian Suhuf: Lembaran wahyu Allah yang tidak dibukukan (berbentuk lembaran kecil sahaja).",
+              "🧭 Hukum Beriman: Hukum mempercayai kitab-kitab Allah adalah Wajib. Sesiapa yang menafikannya dikira kufur. Ini adalah Rukun Iman yang ke-3."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          },
+          {
+            "id": "tauhid-2-2",
+            "componentNum": "2.2",
+            "title": "4 Kitab Yang Wajib Diketahui, Rasul Penerima & Bahasanya",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "📖 Kita wajib menghafal 4 nama kitab utama berserta nabi penerima dan bahasa asalnya:",
+              "📖 Kitab Taurat: Diturunkan kepada Nabi Musa AS dalam Bahasa Ibrani.",
+              "🎻 Kitab Zabur: Diturunkan kepada Nabi Daud AS dalam Bahasa Suryani.",
+              "✝️ Kitab Injil: Diturunkan kepada Nabi Isa AS dalam Bahasa Ibrani.",
+              "🕌 Al-Quran: Diturunkan kepada Nabi Muhammad SAW dalam Bahasa Arab."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "matching",
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "tauhid-2-3",
+            "componentNum": "2.3",
+            "title": "Keistimewaan Al-Quran Banding Kitab Lain",
+            "contentType": "Fakta",
+            "flashcards": [
+              "🏆 Mukjizat Terbesar: Al-Quran ialah mukjizat paling agung yang dianugerahkan kepada Nabi Muhammad SAW.",
+              "🔒 Sentiasa Terpelihara: Al-Quran dijamin keselamatannya oleh Allah SWT daripada sebarang perubahan atau pemalsuan sehingga hari kiamat.",
+              "🎯 Panduan Universal: Al-Quran menjadi panduan hidup yang lengkap untuk seluruh umat manusia (bukan untuk satu kaum sahaja).",
+              "📈 Ganjaran Pahala: Setiap satu huruf Al-Quran yang dibaca diberi ganjaran 10 pahala kebaikan."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "tauhid-2-4",
+            "componentNum": "2.4",
+            "title": "Kesan Beriman Kepada Kitab & Adab Membaca Al-Quran",
+            "contentType": "Amalan",
+            "flashcards": [
+              "📖 Cinta Al-Quran: Rajin membaca, mempelajari tajwid, dan cuba memahami isi kandungan Al-Quran setiap hari.",
+              "🧼 Adab Membaca Al-Quran:",
+              "Mengambil wuduk sebelum memegangnya.",
+              "Duduk dengan sopan menghadap kiblat.",
+              "Membaca dengan tenang (tidak tergesa-gesa).",
+              "Menyimpan Al-Quran di tempat yang tinggi dan bersih."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      },
+      {
+        "lessonNum": 3,
+        "title": "Beriman Kepada Rasul",
+        "components": [
+          {
+            "id": "tauhid-3-1",
+            "componentNum": "3.1",
+            "title": "Pengertian Nabi & Rasul serta Perbezaannya",
+            "contentType": "Fakta",
+            "flashcards": [
+              "👤 Nabi: Lelaki pilihan Allah yang menerima wahyu untuk amal dirinya sahaja dan tidak wajib sampaikan kepada orang lain.",
+              "📣 Rasul: Lelaki pilihan Allah yang menerima wahyu dan Wajib sampaikan kepada umatnya.",
+              "🔢 Bilangan: Bilangan nabi sangat ramai (kira-kira 124,000 orang), manakala bilangan rasul ada 313 orang, tetapi hanya 25 Rasul yang wajib kita ketahui.",
+              "⚖️ Hukum Beriman: Hukum mempercayai nabi dan rasul adalah Wajib (Rukun Iman ke-4)."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice",
+              "fill-in-the-blanks"
+            ]
+          },
+          {
+            "id": "tauhid-3-2",
+            "componentNum": "3.2",
+            "title": "Sifat-sifat Rasul (Wajib, Mustahil & Harus)",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "💡 Sifat para rasul terbahagi kepada tiga kategori:",
+              "✅ Sifat Wajib (Mesti ada):",
+              "Siddiq (Benar)",
+              "Amanah (Jujur / Dipercayai)",
+              "Tabligh (Menyampaikan)",
+              "Fatanah (Bijaksana)",
+              "❌ Sifat Mustahil (Lawan sifat wajib - Tidak mungkin ada):",
+              "Kizb (Dusta / Bohong)",
+              "Khianat (Pecah amanah / Khianat)",
+              "Kitman (Menyembunyikan wahyu)",
+              "Baladah (Bodoh)",
+              "🏃‍♂️ Sifat Harus: Sifat kemanusiaan biasa yang tidak mengurangkan martabat mereka seperti makan, minum, tidur, letih, berkahwin, dan sakit ringan."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "matching",
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "tauhid-3-3",
+            "componentNum": "3.3",
+            "title": "Senarai 25 Rasul & 5 Rasul Ulul Azmi",
+            "contentType": "Hafazan",
+            "flashcards": [
+              "📜 25 Rasul Yang Wajib Diketahui (mengikut turutan):",
+              "Adam, 2. Idris, 3. Nuh, 4. Hud, 5. Saleh, 6. Ibrahim, 7. Lut, 8. Ismail, 9. Ishaq, 10. Yaakub, 11. Yusuf, 12. Ayub, 13. Syuaib, 14. Musa, 15. Harun, 16. Zulkifli, 17. Daud, 18. Sulaiman, 19. Ilyas, 20. Ilyasa', 21. Yunus, 22. Zakaria, 23. Yahya, 24. Isa, 25. Muhammad.",
+              "💪 Rasul Ulul Azmi: 5 rasul yang mempunyai kesabaran paling luar biasa menghadapi tentangan umat mereka:",
+              "Nabi Nuh AS",
+              "Ibrahim AS",
+              "Musa AS",
+              "Isa AS",
+              "Muhammad SAW",
+              "*(Ingat formula singkatan: N-I-M-I-M!)*"
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "ordering",
+              "multiple-choice"
+            ]
+          },
+          {
+            "id": "tauhid-3-4",
+            "componentNum": "3.4",
+            "title": "Kesan Beriman Kepada Rasul",
+            "contentType": "Amalan",
+            "flashcards": [
+              "💖 Sayang Rasul: Sentiasa berselawat ke atas Nabi Muhammad SAW (seperti melafazkan *Sallallahu Alaihi Wasallam*).",
+              "🏃‍♂️ Ikut Sunnah: Mengamalkan amalan nabi dalam kehidupan seharian (makan tangan kanan, memberi salam, melayan orang tua dengan baik).",
+              "⭐ Mencontohi Akhlak: Mengikut sifat Siddiq (sentiasa berkata benar) dan Amanah (menyimpan rahsia atau memulangkan barang kawan) semasa di sekolah."
+            ],
+            "vocab": [],
+            "surahText": [],
+            "questionTypes": [
+              "multiple-choice"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]
