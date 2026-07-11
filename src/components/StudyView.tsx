@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { findComponentById } from '../utils/questionGenerator';
+import { useAppState } from '../context/AppContext';
 
 interface StudyViewProps {
   componentId: string;
@@ -7,6 +8,7 @@ interface StudyViewProps {
 }
 
 export const StudyView: React.FC<StudyViewProps> = ({ componentId, onClose }) => {
+  const { addPracticeLog } = useAppState();
   const match = findComponentById(componentId);
   const [currentIndex, setCurrentIndex] = useState(0);
   const [isFlipped, setIsFlipped] = useState(false);
@@ -53,6 +55,9 @@ export const StudyView: React.FC<StudyViewProps> = ({ componentId, onClose }) =>
         setCurrentIndex(prev => prev + 1);
         setCardKey(prev => prev + 1);
       } else {
+        // Save progress: knownCount+1 because we haven't incremented yet at this point
+        const finalKnown = known ? knownCount + 1 : knownCount;
+        addPracticeLog(subject.id, component.id, finalKnown, cards.length);
         setIsCompleted(true);
       }
     }, 200);
@@ -67,10 +72,10 @@ export const StudyView: React.FC<StudyViewProps> = ({ componentId, onClose }) =>
   return (
     <div className="max-w-md mx-auto px-4 py-6 animate-fade-slide-in">
       {/* Top Header */}
-      <div className="flex justify-between items-center mb-5">
+      <div className="flex justify-between items-start mb-5">
         <div className="min-w-0 flex-1 mr-3">
-          <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400">{subject.name}</span>
-          <h2 className="text-sm font-bold text-slate-800 dark:text-slate-200 truncate">{component.title}</h2>
+          <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400">{subject.name} · Kad Imbasan</span>
+          <h2 className="text-sm font-bold text-slate-800 dark:text-slate-200 leading-snug break-words">{component.title}</h2>
         </div>
         <button 
           onClick={onClose}

@@ -174,7 +174,7 @@ export const TestView: React.FC<TestViewProps> = ({ subjectId, onClose }) => {
       <div className="flex justify-between items-center mb-5">
         <div className="min-w-0 flex-1 mr-3">
           <span className="text-[10px] font-bold uppercase tracking-widest text-slate-400">Ujian Rasmi</span>
-          <h2 className="text-sm font-semibold text-slate-700 dark:text-slate-300 truncate">
+          <h2 className="text-sm font-semibold text-slate-700 dark:text-slate-300 break-words leading-snug">
             {compInfo?.subject.name || 'Silabus KAFA'}
           </h2>
         </div>
@@ -206,6 +206,16 @@ export const TestView: React.FC<TestViewProps> = ({ subjectId, onClose }) => {
 
           {/* Question Card */}
           <div className="glass-panel p-5 rounded-3xl shadow-md mb-4 border border-slate-100 dark:border-slate-800/80">
+            {/* Topic Context — gives student clear frame before reading the question */}
+            {compInfo && (
+              <div className="flex items-start gap-2 mb-3 pb-3 border-b border-slate-100 dark:border-slate-800">
+                <span className="text-base shrink-0 mt-0.5">📌</span>
+                <div className="min-w-0">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-slate-400 block">Topik Soalan</span>
+                  <span className="text-xs font-semibold text-slate-600 dark:text-slate-300 break-words leading-snug block">{compInfo.component.title}</span>
+                </div>
+              </div>
+            )}
             <span className="inline-block text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-1 bg-indigo-50 dark:bg-indigo-950/30 text-indigo-600 dark:text-indigo-400 rounded-lg mb-3">
               {activeQuestion.instruction}
             </span>
