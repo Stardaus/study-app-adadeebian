@@ -1,4 +1,4 @@
-const CACHE_NAME = 'adadeebian-v2';
+const CACHE_NAME = 'adadeebian-v3';
 const ASSETS = [
   './',
   './index.html',
