@@ -21,7 +21,7 @@ export const ProfileSelect: React.FC = () => {
     <div className="max-w-md mx-auto w-full px-4 py-8">
       <div className="text-center mb-8">
         <div className="inline-block p-4 bg-teal-50 dark:bg-teal-950/30 rounded-full mb-3">
-          <img src="/logo.jpg" alt="Logo AdaDebian" className="w-20 h-20 rounded-2xl object-cover shadow-md" />
+          <img src="./logo.jpg" alt="Logo AdaDebian" className="w-20 h-20 rounded-2xl object-cover shadow-md" />
         </div>
         <h1 className="text-3xl font-display font-bold text-teal-600 dark:text-teal-400">AdaDebian</h1>
         <p className="text-slate-500 dark:text-slate-400 mt-1">Aplikasi Pembelajaran KAFA Tahun 2</p>

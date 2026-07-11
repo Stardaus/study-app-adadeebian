@@ -147,7 +147,7 @@ function App() {
             onClick={() => setActiveScreen('dashboard')}
             className="flex items-center gap-2 cursor-pointer"
           >
-            <img src="/logo.jpg" alt="Logo" className="w-8 h-8 rounded-lg object-cover shadow-sm" />
+            <img src="./logo.jpg" alt="Logo" className="w-8 h-8 rounded-lg object-cover shadow-sm" />
             <span className="font-display font-bold text-lg text-teal-600 dark:text-teal-400">AdaDebian</span>
           </div>
 
