@@ -6,7 +6,7 @@ This file tracks the progress, issues, design decisions, and status of the Study
 
 ## 📅 Last Updated
 - **Date**: 2026-07-11
-- **Status**: Core PWA Application fully implemented and compiling successfully!
+- **Status**: Full UI/UX Overhaul completed and deployed to GitHub Pages! ✅
 
 ---
 
@@ -25,37 +25,93 @@ This file tracks the progress, issues, design decisions, and status of the Study
 
 ## 🚀 Progress & Solved Issues
 - [x] **Project Initialization**: Workspace set up.
-- [x] **Memory Synchronization**: Configured project instructions in `GEMINI.md`, `AGENTS.md`, and `.gemini/system.md`.
+- [x] **Memory Synchronization**: Configured project instructions in `GEMINI.md`, `AGENTS.md`.
 - [x] **Syllabus Compilation**: All 6 subjects compiled into Markdown outlines under `/docs/syllabus-md/`.
-- [x] **Scaffold PWA Codebase**: Initialized the React + Vite + TypeScript project, resolved npm dependency caches.
-- [x] **Custom Logo**: Generated a custom children-friendly Islamic study logo asset (`public/logo.jpg`) to replace default icons.
-- [x] **Dynamic Syllabus Compiler**: Created `scripts/parse-syllabus.cjs` which compiles all MD syllabus outlines into a single unified JSON (`src/data/syllabus.json`, 127KB) containing all subjects, lessons, components, flashcards, vocab, and question configurations.
-- [x] **Local DB & Sync Engine**:
-  - Coded the Offline P2P Sync Engine in `src/utils/syncEngine.ts` (logs compressed into small string payloads <3KB with chronological de-duplicated log merging).
-  - Built `src/context/AppContext.tsx` for multi-profile LocalStorage state, Mastery score calculations, and weighted-random adaptive component prioritization.
-- [x] **Dynamic Question Generator**: Coded `src/utils/questionGenerator.ts` which automatically generates context-appropriate Multiple Choice, Jawi/Arabic Matching, Ordering (sequence steps or surah verses), and Fill-in-the-blank questions based on the syllabus.
-- [x] **PWA Application Views**:
-  - `ProfileSelect`: Create and select profile with cute emojis.
-  - `Dashboard`: Subject grid progress, statistics, and adaptive "Cabaran Hari Ini" weak-spot practice suggestions.
-  - `SubjectDetail`: Outline of lessons/components, mastery metrics, and study/practice/test triggers.
-  - `StudyView`: 3D card flipping flashcards with self-assessment (Tahu/Tidak Tahu).
-  - `PracticeView`: Adaptive practice session with active question checking (MC, matching, ordering) and instant correction.
-  - `TestView`: Standard subject exams with no instant feedback, generating score certificates and honors rank (Mumtaz, Jayyid, etc.) upon submission.
-  - `SyncView`: 2-way handshake QR sync screen with canvas rendering, camera scanning (jsQR), and manual copy-paste backup.
-- [x] **Responsive Shell & Theme**: Added navbar/footer shell, Outfit/Jakarta fonts, custom scrollbars, and Light/Dark mode toggling.
-- [x] **Progressive Web App (PWA) Offline Capability**: Set up `manifest.json` and a caching Service Worker `sw.js` for 100% offline client-side execution.
+- [x] **Scaffold PWA Codebase**: Initialized the React + Vite + TypeScript project.
+- [x] **Custom Logo**: Generated custom children-friendly Islamic study logo (`public/logo.jpg`). Fixed relative path (`./logo.jpg`) for GitHub Pages subdirectory hosting.
+- [x] **Dynamic Syllabus Compiler**: `scripts/parse-syllabus.cjs` compiles all MD outlines into unified `src/data/syllabus.json` (127KB).
+- [x] **Local DB & Sync Engine**: Offline P2P Sync Engine, AppContext multi-profile LocalStorage, Mastery calculations, adaptive component prioritization.
+- [x] **Dynamic Question Generator**: `src/utils/questionGenerator.ts` — auto-generates MC, Matching, Ordering, Fill-in-blank questions.
+- [x] **GitHub Pages Deployment**: Actions workflow configured. Deploy succeeds. Service worker version bumped to `v2` to force cache refresh on all clients.
+- [x] **GitHub Actions Node.js deprecation warning**: Bumped `actions/configure-pages` to `v5`.
+
+### 🎨 UI/UX Overhaul (Completed this session)
+Complete frontend redesign across all 8 files:
+
+**`src/index.css`** — Design system overhaul:
+- Rich keyframe animations: `fadeSlideIn`, `scaleIn`, `slideUp`, `bounceIn`, `cardAppear`, `celebrationPop`, `progressGrow`, `softPulse`, `shimmer`
+- Animation utility classes with staggered delay helpers
+- Glassmorphism `.glass-panel` improvements for both light and dark
+- Button system: `.btn-primary`, `.btn-success`, `.btn-danger`
+- Hero gradient background, `text-gradient` utility
+- `safe-bottom` for iPhone notch support
+- `subject-card` hover-lift with cubic-bezier spring
+
+**`src/App.tsx`** — Shell improvements:
+- Animated screen transitions (opacity + translateY fade, 200ms)
+- Breadcrumb in compact 56px header
+- Custom exit modal approach (no `confirm()`)
+- Mobile bottom navigation bar (Home / Sync / Profile)
+- Pulsing logo loading screen with green activity dot
+- Time-aware greeting passed to screens
+
+**`src/components/ProfileSelect.tsx`** — Redesign:
+- Grid layout for profiles with hover-lift effect
+- Delete button visible on hover (desktop)
+- Staggered slide-up entry animations
+- Gradient avatar ring, improved form UX
+
+**`src/components/Dashboard.tsx`** — Redesign:
+- Time-aware greeting (Selamat Pagi/Petang/Malam)
+- New-user empty state panel with rocket emoji
+- Gradient progress bars per subject card with spring hover lift
+- Mastery dots on adaptive challenges section
+- Stats row with emoji icons
+
+**`src/components/SubjectDetail.tsx`** — Redesign:
+- Gradient hero banner with progress bar
+- Hover-lift action cards (Practice / Test)
+- Per-component inline progress bars in lesson list
+- Fixed invalid `py-0.2` Tailwind class (was broken)
+- Gradient numbered lesson badges
+
+**`src/components/StudyView.tsx`** — Redesign:
+- Assessment buttons locked/dimmed until card is flipped (UX fix)
+- Card dot progress indicator row
+- `animate-card-appear` on each new card
+- SVG circular progress ring on completion screen
+- Gradient card back background
+- Gentle pulsing flip hint
+
+**`src/components/PracticeView.tsx`** — Redesign:
+- Custom exit modal (replaced `confirm()`)
+- A/B/C/D alphabetical option labels with color on reveal
+- Gradient check/submit buttons
+- Feedback panel slide-up animation on answer
+- Score-based emoji (🏆/👍/💪) and Mumtaz/Jayyid label
+- SVG score ring on completion
+
+**`src/components/TestView.tsx`** — Redesign:
+- Custom exit modal (replaced `confirm()`)
+- A/B/C/D option labels, indigo gradient progress bar
+- Certificate card with colored top-band gradient
+- SVG score ring with score-adaptive color
+- Gradient submit button, cleaner loading spinner
 
 ---
 
 ## 🔍 Current Issues & Recommended Next Steps
-1. **PWA Installation Prompt**: Add a nice banner on the dashboard to prompt mobile users to install the app as a standalone web app.
-2. **Audio/Recitation Support**: Add audio buttons to Hafazan surah flashcards so children can listen to verses offline.
-3. **P2P Sync Field Testing**: Conduct physical network tests scanning the generated QR codes between two phones/browsers to gather UX feedback on camera responsiveness.
+1. **PWA Install Prompt**: Add "Install App" banner for mobile users on dashboard.
+2. **SyncView QR HiDPI Fix**: Canvas is rendering at 280px but displayed at 240px — needs devicePixelRatio correction for sharp QR codes on retina screens.
+3. **Audio Recitation**: Add audio buttons to Hafazan surah flashcards for offline listening.
+4. **Bundle Size Warning**: JS bundle is 512KB (Vite warns at >500KB). Consider lazy-loading PracticeView and TestView with dynamic imports.
+5. **Mobile Profile Delete**: Profile delete button is opacity-0 on hover — unreachable on touch devices. Move delete to a long-press or menu action.
 
 ---
 
 ## 💡 Important Design Decisions & Notes
-- **App Language**: The user interface and questions are in **Bahasa Malaysia**, while developer discussion is in **English**.
-- **Self-contained Bundling**: The entire curriculum (lessons, components, cards) is pre-compiled at build time into `syllabus.json`. No API backend is required; the app runs completely standalone offline.
-- **Sync Limit**: QR codes hold <3KB of data. Logs are packed using compact epochs and short-keys, making 100+ entry logs fit under 1.8KB.
-- **Zero-Dependency Scanner**: Scanning is performed locally with the pure-JS `jsQR` library using canvas capture, avoiding complex native wrappers.
+- **App Language**: UI and questions in **Bahasa Malaysia**; developer discussion in **English**.
+- **Self-contained Bundling**: Entire curriculum is pre-compiled into `syllabus.json`. No API backend required — completely offline.
+- **Sync Limit**: QR codes hold <3KB of data. Logs packed using compact epoch keys, making 100+ entry logs fit under 1.8KB.
+- **Relative Paths**: All asset paths use `./` prefix (not `/`) to work on GitHub Pages subdirectory `/study-app-adadeebian/`.
+- **Service Worker Versioning**: Bump `CACHE_NAME` in `public/sw.js` whenever deploying code fixes to force cache refresh on existing clients.
